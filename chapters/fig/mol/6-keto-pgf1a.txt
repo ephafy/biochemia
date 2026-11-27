@@ -1,0 +1,59 @@
+nazov: 6-keto-prostaglandín F₁α
+skratka: 6-keto-PGF₁α
+sumarny: C20H33O6-
+smiles: CCCCC[C@H](O)/C=C/[C@@H]1[C@@H](CC(=O)CCCCC(=O)[O-])[C@@H](O)C[C@H]1O
+zdroj: PubChem CID 5280888 (6-Ketoprostaglandin F1 alpha, C20H34O6) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -7.124 1.335 <
+a C2 . -6.260 0.833
+a C3 . -5.392 1.330
+a C4 . -4.528 0.828
+a C5 . -3.660 1.325
+a C6 . -2.796 0.823
+a C7 . -1.928 1.320
+a C8 . -1.064 0.818
+a C9 . -0.196 1.316
+a C10 . -0.089 2.309
+a C11 . 0.891 2.514
+a C12 . 1.387 1.647
+a C13 . 0.716 0.905
+a C14 . 0.921 -0.073
+a C15 . 1.871 -0.385
+a O1 O 2.616 0.282
+a C16 . 2.076 -1.364
+a C17 . 3.026 -1.676
+a C18 . 3.231 -2.654
+a C19 . 4.181 -2.966
+a C20 . 4.386 -3.945
+a O2 O 3.641 -4.612
+a O3 O^- 5.336 -4.257
+a O4 OH 2.382 1.539
+a O5 HO -0.829 2.981 <
+a O6 OH -2.798 -0.177
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2r
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12
+b C12 C13
+b C13 C14 w
+b C14 C15
+b C15 O1 2
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O2 2
+b C20 O3
+b C12 O4 w
+b C10 O5 w
+b C6 O6 h
+b C13 C9

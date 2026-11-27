@@ -1,0 +1,23 @@
+{
+  "titul": "Dve cesty triacylglycerolov krvou, ktoré bežia rovnako. Enterocyt zloží tuk z potravy s apoB-48 do chylomikrónu, ktorý ide lymfou do krvi; hepatocyt zloží vlastný tuk s apoB-100 do VLDL, ktorá ide priamo do krvi. Obe častice nakladá prenášač MTP. V krvi im HDL požičia apoC-II a apoE. ApoC-II aktivuje lipoproteínovú lipázu na kapilárach tukového tkaniva, srdca a svalu, ktorá rozštiepi triacylglyceroly na mastné kyseliny a glycerol. Zo chylomikrónu ostane zvyšok, ktorý pečeň vychytá cez apoE; z VLDL vznikne IDL, ktorú pečeň vychytá alebo hepatálna lipáza zmení na LDL.",
+  "sirka": 720,
+  "nadpis": "EXOGÉNNA CESTA (ČREVO) · ENDOGÉNNA CESTA (PEČEŇ)",
+  "rady": [
+    [ { "id": "ent", "nazov": "ENTEROCYT", "text": ["TAG z potravy + apoB-48 (MTP)", "→ chylomikrón → lymfa → krv"], "trieda": "bx-c" },
+      { "id": "hep", "nazov": "HEPATOCYT", "text": ["vlastné TAG + apoB-100 (MTP)", "→ VLDL → priamo do krvi"], "trieda": "bx-c" } ],
+    [ { "id": "cm", "nazov": "CHYLOMIKRÓN", "text": ["dostane apoC-II a apoE od HDL"] },
+      { "id": "vldl", "nazov": "VLDL", "text": ["dostane apoC-II a apoE od HDL"] } ],
+    { "uzly": [ { "id": "lpl", "nazov": "LIPOPROTEÍNOVÁ LIPÁZA NA KAPILÁRACH · 11.3.3", "text": ["tukové tkanivo, srdce, sval; aktivuje ju apoC-II", "TAG → MK (do buniek) + glycerol (do pečene)"], "trieda": "bx-m", "odkaz": "#sub-11-3-3" } ], "plne": false },
+    [ { "id": "zv", "nazov": "ZVYŠOK CHYLOMIKRÓNU", "text": ["apoC-II späť do HDL", "pečeň ho vychytá cez apoE"] },
+      { "id": "idl", "nazov": "IDL (ZVYŠOK VLDL)", "text": ["pečeň ju vychytá (apoE),", "alebo hepatálna lipáza → LDL"] } ],
+    [ { "id": "pec", "nazov": "PEČEŇ", "text": ["endocytóza → lyzozóm"] },
+      { "id": "ldl", "nazov": "LDL · 11.4", "text": ["jediný apoB-100, veľa cholesterolu"], "trieda": "bx-c", "odkaz": "#sec-11-4" } ]
+  ],
+  "sipky": [
+    { "od": "ent", "do": "cm" }, { "od": "hep", "do": "vldl" },
+    { "od": "cm", "do": "lpl" }, { "od": "vldl", "do": "lpl" },
+    { "od": "lpl", "do": "zv" }, { "od": "lpl", "do": "idl" },
+    { "od": "zv", "do": "pec" }, { "od": "idl", "do": "ldl" }
+  ],
+  "pata": "po jedle inzulín pridá LPL tukovému tkanivu; nalačno si MK berie najmä srdce (LPL s nízkym Km)"
+}

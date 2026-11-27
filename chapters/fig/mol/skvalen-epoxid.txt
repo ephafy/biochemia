@@ -1,0 +1,68 @@
+nazov: 2,3-epoxyskvalén (oxidoskvalén)
+sumarny: C30H50O
+smiles: CC(C)=CCC/C(C)=C/CC/C(C)=C/CC/C=C(\C)CC/C=C(\C)CC[C@@H]1OC1(C)C
+zdroj: PubChem CID 5459811 ((S)-2,3-Epoxysqualene, C30H50O) · overené 2026-11-13
+projekcia: skeletálny vzorec; (S)-epoxid na jednom konci reťazca · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 -9.395 1.178
+a C2 . -9.395 0.178
+a C3 . -8.530 -0.323
+a C4 . -7.663 0.176
+a C5 . -6.798 -0.324
+a C6 . -5.931 0.175
+a C7 . -5.066 -0.326
+a C8 . -4.199 0.174
+a C9 . -3.334 -0.327
+a C10 . -2.467 0.172
+a C11 . -1.602 -0.328
+a C12 . -0.735 0.171
+a C13 . 0.130 -0.330
+a C14 . 0.997 0.169
+a C15 . 1.862 -0.331
+a C16 CH_3 1.862 -1.331
+a C17 . 2.729 0.168
+a C18 . 3.594 -0.333
+a C19 . 4.461 0.167
+a C20 . 5.326 -0.334
+a C21 CH_3 5.326 -1.334
+a C22 . 6.193 0.165
+a C23 . 7.058 -0.335
+a C24 . 7.925 0.164
+a C25 . 8.925 0.163
+a O1 O 8.425 1.030
+a C26 CH_3 9.098 -0.822
+a C27 CH_3 9.865 0.504
+a C28 CH_3 -2.467 1.172
+a C29 CH_3 -5.931 1.175
+a C30 H_3C -10.262 -0.322 <
+b C1 C2
+b C2 C3 2r
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2r
+b C7 C8
+b C8 C9
+b C9 C10
+b C10 C11 2r
+b C11 C12
+b C12 C13
+b C13 C14
+b C14 C15 2l
+b C15 C16
+b C15 C17
+b C17 C18
+b C18 C19
+b C19 C20 2l
+b C20 C21
+b C20 C22
+b C22 C23
+b C24 C23 w
+b C24 C25
+b C25 O1
+b C25 C26
+b C25 C27
+b C10 C28
+b C6 C29
+b C2 C30
+b O1 C24

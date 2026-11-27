@@ -1,0 +1,53 @@
+nazov: leukotrién A₄
+skratka: LTA₄
+sumarny: C20H29O3-
+smiles: CCCCC/C=C\C\C=C/C=C/C=C/[C@@H]1O[C@H]1CCCC(=O)[O-]
+zdroj: PubChem CID 5280383 (Leukotriene A4, C20H30O3) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -3.201 -4.127 <
+a C2 . -2.336 -4.628
+a C3 . -1.469 -4.130
+a C4 . -0.604 -4.632
+a C5 . 0.263 -4.134
+a C6 . 1.128 -4.635
+a C7 . 1.995 -4.137
+a C8 . 1.997 -3.137
+a C9 . 2.864 -2.639
+a C10 . 2.866 -1.639
+a C11 . 2.001 -1.137
+a C12 . 2.003 -0.137
+a C13 . 1.138 0.365
+a C14 . 1.140 1.365
+a C15 . 0.275 1.866
+a C16 . -0.223 2.733
+a O1 O -0.725 1.868
+a C17 . -0.221 3.733
+a C18 . -1.086 4.235
+a C19 . -1.084 5.235
+a C20 . -1.949 5.737
+a O2 O -2.816 5.238
+a O3 O^- -1.947 6.737
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2r
+b C7 C8
+b C8 C9
+b C9 C10 2r
+b C10 C11
+b C11 C12 2r
+b C12 C13
+b C13 C14 2r
+b C15 C14 w
+b C15 C16
+b C16 O1
+b C16 C17 h
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O2 2
+b C20 O3
+b O1 C15

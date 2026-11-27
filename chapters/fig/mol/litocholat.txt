@@ -1,0 +1,64 @@
+nazov: litocholát
+skratka: kyselina litocholová
+sumarny: C24H39O3-
+smiles: C[C@H](CCC(=O)[O-])[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+zdroj: PubChem CID 9903 (Lithocholic Acid, C24H40O3) · overené 2026-11-13
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 2.410 0.991
+a C2 . 2.412 -0.009
+a C3 . 3.279 -0.507
+a C4 . 4.144 -0.005
+a C5 . 5.011 -0.503
+a O1 O 5.014 -1.503
+a O2 O^- 5.876 -0.001
+a C6 . 1.547 -0.511
+a C7 . 1.445 -1.505
+a C8 . 0.467 -1.716
+a C9 . -0.035 -0.851
+a C10 . 0.633 -0.106
+a C11 . 0.322 0.844
+a C12 . -0.657 1.050
+a C13 . -1.325 0.305
+a C14 . -1.013 -0.645
+a C15 . -1.681 -1.390
+a C16 . -2.659 -1.184
+a C17 . -2.971 -0.234
+a C18 . -2.303 0.511
+a C19 . -2.614 1.461
+a C20 . -3.593 1.667
+a C21 . -4.260 0.922
+a C22 . -3.949 -0.028
+a O3 HO -5.239 1.128 <
+a C23 CH_3 -1.636 1.256
+a C24 CH_3 1.374 0.564
+b C2 C1 w
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 O1 2
+b C5 O2
+b C2 C6
+b C6 C7 h
+b C7 C8
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12
+b C13 C12 h
+b C13 C14
+b C14 C15 w
+b C15 C16
+b C17 C16 w
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 C21
+b C21 C22
+b C21 O3 w
+b C18 C23 h
+b C10 C24 h
+b C10 C6
+b C14 C9
+b C18 C13
+b C22 C17

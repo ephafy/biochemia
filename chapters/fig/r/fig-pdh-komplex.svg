@@ -1,0 +1,174 @@
+<svg width="690" height="466" xmlns="http://www.w3.org/2000/svg" viewBox="0 -4.6 690 465.9" data-vb="0 -4.6 690 465.9" role="img" aria-labelledby="t-pdh-komplex">
+<style data-standalone="1">
+svg{--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,#201e1d 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,#2d2b2b 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,#2d2b2b 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,#2d2b2b 22%,transparent);--color-accent:#2a66ab;--color-accent-2:#c23a55;--color-accent-100:#eef4fb;--color-accent-200:#dae7f6;--color-accent-300:#b7d0ec;--color-accent-400:#8bb2de;--color-accent-500:#5c91cd;--color-accent-600:#3774b9;--color-accent-700:#265c9c;--color-accent-800:#1b4372;--color-accent-900:#112a48;--color-accent-2-100:#fdf0f2;--color-accent-2-200:#f9dce1;--color-accent-2-300:#f2b9c3;--color-accent-2-400:#e88c9c;--color-accent-2-500:#d95f76;--color-accent-2-600:#c23a55;--color-accent-2-700:#9f2b43;--color-accent-2-800:#742032;--color-accent-2-900:#46131e;--site-accent:#2a66ab;--site-accent-2:#c23a55;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:#fff;stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:#fff;stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:#3a2d00}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:#fff;stroke-width:1.3}
+.rk-b path{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:#fff;stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="t-pdh-komplex">Pyruvátdehydrogenázový komplex. Celková reakcia: pyruvát, koenzým A a NAD+ dávajú acetyl-CoA, oxid uhličitý a NADH; reakcia je nevratná. V komplexe pracujú tri enzýmy za sebou. E1 s tiamíndifosfátom odštiepi oxid uhličitý a dvojuhlíkový zvyšok podrží na tiamíne. E2 má rameno s lipoamidom: zvyšok sa pri prenose na lipoamid oxiduje na acetyl a z ramena prejde na koenzým A. Lipoamid ostane redukovaný na dve SH-skupiny. E3 ho pomocou FAD znovu oxiduje na disulfid a vodíky odovzdá NAD+. Výrezy: vzorec tiamíndifosfátu s pracovným uhlíkom a tri stavy ramena – disulfid, acetyl na síre, dve SH-skupiny.</title>
+<defs><marker id="fig-pdh-komplex-sip" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk" d="M0,0L8,3.5L0,7z"/></marker><marker id="fig-pdh-komplex-sip-koe" viewBox="0 0 7 6" refX="6.4" refY="3" markerWidth="7" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-koe" d="M0,0L7,3L0,6z"/></marker><marker id="fig-pdh-komplex-sip-nv" viewBox="0 0 11 10" refX="4" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-nv" d="M0,0L11,5L0,10z"/></marker></defs>
+<text class="cap" x="12" y="14">matrix mitochondrie · pyruvát + CoA + NAD⁺ → acetyl-CoA + CO₂ + NADH</text>
+<g class="mol" transform="translate(78,76)"><g transform="translate(-5.3,-5.5)"><path class="bd" d="M0,0L-13.9,8M-1.5,0L-1.5,-16.2M1.6,0L1.6,-16.2M0,0L19.1,11"/><path class="bd hl" d="M20.6,11L20.6,27.2M17.5,11L17.5,27.2M19.1,11L32.7,3.1"/><text class="at" x="-15.6" y="14.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="-3.7" y="-18.4">O</text><text class="at hl" x="15.3" y="36.6">O</text><text class="at hl" x="34.4" y="3.6">O<tspan class="ix" dy="-3.9">−</tspan></text></g></g><text class="mn" x="78" y="119.6" text-anchor="middle">pyruvát</text><text class="ms" x="78" y="130.4" text-anchor="middle">(Pyr)</text>
+<g class="mol" transform="translate(612,76)"><g transform="translate(-9.9,4.4)"><path class="bd" d="M0,0L-13.9,8M-1.5,0L-1.5,-16.2M1.6,0L1.6,-16.2M0,0L14.4,8.3M23.7,8.3L32.8,3.1"/><text class="at" x="-15.6" y="14.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="-3.7" y="-18.4">O</text><text class="at hl" x="16.1" y="14.6">S</text><text class="at" x="34.5" y="2">CoA</text></g></g><text class="mn" x="612" y="109.7" text-anchor="middle">acetyl-CoA</text><text class="ms" x="612" y="120.5" text-anchor="middle">(Ac-CoA)</text>
+<path class="rx nv" d="M130.6,76L548.3,76" marker-end="url(#fig-pdh-komplex-sip-nv)"/><text class="enz" x="342.7" y="64.4" text-anchor="middle">pyruvátdehydrogenázový komplex</text><path class="koa" d="M222.8,91Q222.8,76 236.7,76"/><rect class="koe" x="200" y="94" width="45.5" height="13" rx="2"/><text class="koet" x="222.8" y="103.8" text-anchor="middle">CoA–SH</text><path class="koa" d="M322.5,91Q322.5,76 342.7,76"/><rect class="koe" x="306" y="94" width="33" height="13" rx="2"/><text class="koet" x="322.5" y="103.8" text-anchor="middle">NAD⁺</text><path class="koa" d="M342.7,76Q362.9,76 362.9,91" marker-end="url(#fig-pdh-komplex-sip-koe)"/><rect class="koe" x="344" y="94" width="37.7" height="13" rx="2"/><text class="koet" x="362.9" y="103.8" text-anchor="middle">NADH</text><path class="koa" d="M448.8,76Q458.8,76 458.8,91" marker-end="url(#fig-pdh-komplex-sip-koe)"/><rect class="koe" x="446.2" y="94" width="25.1" height="13" rx="2"/><text class="koet" x="458.8" y="103.8" text-anchor="middle">CO₂</text>
+<g class="rk" data-rk="tdp" role="button" tabindex="0" aria-expanded="false"><title>Rozbaliť podrobnosti: E1 · dekarboxyluje tiamíndifosfát (B₁)</title><rect class="bx-k" x="35" y="186.5" width="170" height="35" rx="3"/><text class="lblb" x="120" y="201.6" text-anchor="middle">E1 · dekarboxyluje</text><text class="lblb" x="120" y="214.1" text-anchor="middle">tiamíndifosfát (B₁)</text><g class="rk-b"><circle cx="204" cy="187.5" r="6.3"/><path d="M200.9,187.5H207.1"/><path class="rk-v" d="M204,184.4V190.6"/></g></g>
+<rect class="bx-k" x="245" y="186.5" width="210" height="35" rx="3"/><text class="lblb" x="350" y="201.6" text-anchor="middle">E2 · prenáša acetyl</text><text class="lblb" x="350" y="214.1" text-anchor="middle">lipoamid · koenzým A (B₅)</text>
+<rect class="bx-k" x="498" y="186.5" width="180" height="35" rx="3"/><text class="lblb" x="588" y="201.6" text-anchor="middle">E3 · obnoví lipoamid</text><text class="lblb" x="588" y="214.1" text-anchor="middle">FAD (B₂) · NAD⁺ (B₃)</text>
+<path class="rx" d="M209,204L241,204" marker-end="url(#fig-pdh-komplex-sip)"/>
+<path class="rx" d="M459,204L494,204" marker-end="url(#fig-pdh-komplex-sip)"/>
+<text class="sub" x="120" y="238" text-anchor="middle">CO₂ odíde, zvyšok C₂</text>
+<text class="sub" x="120" y="250" text-anchor="middle">ostane na tiamíne</text>
+<text class="sub" x="350" y="238" text-anchor="middle">zvyšok sa oxiduje na acetyl,</text>
+<text class="sub" x="350" y="250" text-anchor="middle">z ramena prejde na CoA</text>
+<text class="sub" x="588" y="238" text-anchor="middle">vodíky: lipoamid → FAD</text>
+<text class="sub" x="588" y="250" text-anchor="middle">→ NAD⁺ → NADH</text>
+<g class="mol" transform="translate(120,350)"><g transform="translate(-68.8,16.8)"><path class="bd" d="M13.2,9.2L0,18.7M0,18.7L-17.8,5.8M-17.8,5.8L-11,-15.1M-11,-15.1L6.4,-15.1M-11,-15.1L8.1,-26.1M8.1,-26.1L27.1,-15.1M27.1,-15.1L46.2,-26.1M46.2,-26.1L65.2,-15.1M65.2,-15.1L84.3,-26.1M82.7,-26.1L82.7,-42.3M85.8,-26.1L85.8,-42.3M84.3,-26.1L97.5,-18.5M113.4,-20.9L118.2,-23.7"/><path class="bd hl" d="M12.9,-9.3L15.9,0"/><text class="at hl" x="8.1" y="-11.5">S</text><text class="at hl" x="14.9" y="9.4">S</text><text class="at" x="80.5" y="-44.5">O</text><text class="at" x="99.2" y="-11.5">NH</text><text class="at" x="119.9" y="-24.7">Lys–E2</text></g></g><text class="mn" x="120" y="397.5" text-anchor="middle">lipoamid (oxidovaný)</text>
+<g class="mol" transform="translate(556,350)"><g transform="translate(-48.8,5.5)"><path class="bd" d="M0,0L0,16.2M0,0L-19.1,-11M-19.1,-11L-38.1,0M-38.1,0L-52.5,-8.3M0,0L19.1,-11M19.1,-11L38.1,0M38.1,0L57.2,-11M57.2,-11L76.2,0M76.2,0L95.3,-11M93.7,-11L93.7,-27.2M96.8,-11L96.8,-27.2M95.3,-11L108.5,-3.3M124.4,-5.8L129.2,-8.6"/><text class="at hl" x="-2.9" y="25.6">SH</text><text class="at hl" x="-54.2" y="-7.4" text-anchor="end">HS</text><text class="at" x="91.5" y="-29.4">O</text><text class="at" x="110.2" y="3.6">NH</text><text class="at" x="130.9" y="-9.6">Lys–E2</text></g></g><text class="mn" x="556" y="393.6" text-anchor="middle">dihydrolipoamid (redukovaný)</text>
+<g class="rk" data-rk="rameno" role="button" tabindex="0" aria-expanded="false"><title>Rozbaliť podrobnosti: E1 + E2: rameno prevezme acetyl a odovzdá ho CoA</title><path class="rk-hit" d="M218.6,328L426.4,328"/><path class="rx" d="M218.6,328L426.4,328" marker-end="url(#fig-pdh-komplex-sip)"/><text class="enz" x="322.5" y="317.9" text-anchor="middle">E1 + E2: rameno prevezme acetyl a odovzdá ho CoA</text><g class="rk-b"><circle cx="388" cy="340" r="6.3"/><path d="M384.9,340H391.1"/><path class="rk-v" d="M388,336.9V343.1"/></g></g>
+<path class="rx" d="M426.4,372L218.6,372" marker-end="url(#fig-pdh-komplex-sip)"/><text class="enz" x="322.5" y="387.4" text-anchor="middle">E3</text><path class="koa" d="M342.7,357Q342.7,372 322.5,372"/><rect class="koe" x="326.2" y="341" width="33" height="13" rx="2"/><text class="koet" x="342.7" y="350.8" text-anchor="middle">NAD⁺</text><path class="koa" d="M322.5,372Q302.3,372 302.3,357" marker-end="url(#fig-pdh-komplex-sip-koe)"/><rect class="koe" x="283.4" y="341" width="37.7" height="13" rx="2"/><text class="koet" x="302.3" y="350.8" text-anchor="middle">NADH</text>
+<path class="rx" d="M14,426L36,426" marker-end="url(#fig-pdh-komplex-sip)"/><text class="sub" x="43" y="429.3">premena</text><path class="rx nv" d="M99.9,426L115.4,426" marker-end="url(#fig-pdh-komplex-sip-nv)"/><text class="sub" x="128.9" y="429.3">nevratný (riadiaci) krok</text><text class="enz" x="255.2" y="429.3">enzým</text><rect class="koe" x="301.5" y="419.5" width="27.6" height="13" rx="2"/><text class="koet" x="315.2" y="429.3" text-anchor="middle">ATP</text><text class="sub" x="336.2" y="429.3">koenzým, kosubstrát</text><text class="at hl" x="448" y="429.6">O</text><text class="sub" x="467" y="429.3">skupina, o ktorú v reakcii ide</text><g class="rk-b"><circle cx="20.5" cy="443" r="6.3"/><path d="M17.4,443H23.6"/><path class="rk-v" d="M20.5,439.9V446.1"/></g><text class="sub" x="33" y="446.3">klik rozbalí podrobnosti</text>
+
+<g class="rk-panel" data-rk-panel="tdp" data-h="226" transform="translate(0,461.3)"><rect class="rk-bg" x="0" y="0" width="690" height="226"/><path class="rk-line" d="M0,.75H690"/><text class="rk-t" x="12" y="17">Tiamíndifosfát: koenzým, ktorý ruší väzbu vedľa ketoskupiny</text><g class="rk rk-x is-open" data-rk="tdp" role="button" tabindex="0" aria-label="Zavrieť výrez"><title>Zavrieť</title><circle cx="676" cy="13" r="7.5"/><path d="M673,10l6,6m0,-6l-6,6"/></g>
+<g class="mol" transform="translate(176,106)"><g transform="translate(6.7,4.9)"><path class="bd" d="M13.2,9.2L0,18.7M-0.9,20L-10.7,12.8M0.9,17.5L-8.9,10.3M-15.9,0L-11,-15.1M-11,-16.7L11,-16.7M-11,-13.6L11,-13.6M11,-15.1L15.9,0M-11,-15.1L-11,-31.3M11,-15.1L23.9,-32.9M23.9,-32.9L45.8,-30.6M45.8,-30.6L54.5,-42.6M64.2,-48.4L78.3,-48.4M91.9,-48.4L104.7,-48.4M-23.6,7.7L-38.7,12.6M-38.7,12.6L-57.8,1.6M-59.3,1.6L-59.3,-20.4M-56.2,1.6L-56.2,-20.4M-57.8,-20.4L-71,-28.1M-81.8,-26.7L-95.1,-19.1M-83.4,-29.4L-96.7,-21.8M-95.9,-20.4L-95.9,-4.2M-89.3,3.6L-76,11.2M-90.9,6.3L-77.6,13.9M-76.8,12.6L-57.8,1.6M-95.9,-20.4L-109.8,-28.4M-76.8,12.6L-76.8,28.8"/><path class="bd hl" d="M0,18.7L0,34.9"/><text class="at" x="14.9" y="9.4">S</text><text class="at" x="-21.9" y="9.4">N<tspan class="ix" dy="-3.9">+</tspan></text><text class="at hl" x="-4.4" y="44.3">H</text><text class="at" x="-14.5" y="-33.5">CH<tspan class="ix" dy="2.6">3</tspan></text><text class="at" x="55" y="-44.8">O</text><circle class="pc" cx="85.1" cy="-48.4" r="6.2"/><text class="at pt" x="85.1" y="-45.1" text-anchor="middle">P</text><circle class="pc" cx="111.5" cy="-48.4" r="6.2"/><text class="at pt" x="111.5" y="-45.1" text-anchor="middle">P</text><text class="at" x="-80.9" y="-27.8">N</text><text class="at" x="-100" y="5.2">N</text><text class="at" x="-111.5" y="-27.8" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="-80.9" y="38.2">NH<tspan class="ix" dy="2.6">2</tspan></text></g></g><text class="mn" x="176" y="167.7" text-anchor="middle">tiamíndifosfát</text><text class="ms" x="176" y="178.5" text-anchor="middle">(TDP)</text>
+<text class="rk-n" x="86.8" y="194" text-anchor="middle">pyrimidínový kruh</text>
+<text class="rk-n" x="200.5" y="194" text-anchor="middle">tiazolový kruh</text>
+<text class="rk-n" x="346" y="52"><tspan class="b">Pracovný uhlík</tspan> (modrý) leží medzi dusíkom a sírou.</text>
+<text class="rk-n" x="346" y="74">1. Naviaže sa naň ketouhlík pyruvátu.</text>
+<text class="rk-n" x="346" y="89">2. Väzba ku karboxylu sa tým preruší – karboxyl odíde ako CO₂.</text>
+<text class="rk-n" x="346" y="104">3. Na tiamíne ostane dvojuhlíkový zvyšok (hydroxyetyl,</text>
+<text class="rk-n" x="358" y="117">„aktívny acetaldehyd“); prevezme ho rameno E2.</text>
+<text class="rk-n" x="346" y="143">To isté robí vo 2-oxoglutarátdehydrogenáze a v transketoláze:</text>
+<text class="rk-n" x="346" y="156">vždy rozpojí uhlíky hneď vedľa ketoskupiny a zvyšok podrží.</text>
+<text class="rk-n" x="346" y="182">Tiamín je vitamín B₁; dva fosfáty mu pridá až bunka.</text>
+</g>
+
+<g class="rk-panel" data-rk-panel="rameno" data-h="330" transform="translate(0,461.3)"><rect class="rk-bg" x="0" y="0" width="690" height="330"/><path class="rk-line" d="M0,.75H690"/><text class="rk-t" x="12" y="17">Tri stavy ramena E2: disulfid → acetyl na síre → dve SH-skupiny</text><g class="rk rk-x is-open" data-rk="rameno" role="button" tabindex="0" aria-label="Zavrieť výrez"><title>Zavrieť</title><circle cx="676" cy="13" r="7.5"/><path d="M673,10l6,6m0,-6l-6,6"/></g>
+<g class="mol" transform="translate(120,86)"><g transform="translate(-68.8,16.8)"><path class="bd" d="M13.2,9.2L0,18.7M0,18.7L-17.8,5.8M-17.8,5.8L-11,-15.1M-11,-15.1L6.4,-15.1M-11,-15.1L8.1,-26.1M8.1,-26.1L27.1,-15.1M27.1,-15.1L46.2,-26.1M46.2,-26.1L65.2,-15.1M65.2,-15.1L84.3,-26.1M82.7,-26.1L82.7,-42.3M85.8,-26.1L85.8,-42.3M84.3,-26.1L97.5,-18.5M113.4,-20.9L118.2,-23.7"/><path class="bd hl" d="M12.9,-9.3L15.9,0"/><text class="at hl" x="8.1" y="-11.5">S</text><text class="at hl" x="14.9" y="9.4">S</text><text class="at" x="80.5" y="-44.5">O</text><text class="at" x="99.2" y="-11.5">NH</text><text class="at" x="119.9" y="-24.7">Lys–E2</text></g></g><text class="mn" x="120" y="133.5" text-anchor="middle">lipoamid (oxidovaný)</text>
+<g class="mol" transform="translate(528,86)"><g transform="translate(-27.4,5.5)"><path class="bd" d="M0,0L0,16.2M0,0L-19.1,-11M-19.1,-11L-38.1,0M-38.1,0L-52.5,-8.3M0,0L19.1,-11M19.1,-11L38.1,0M38.1,0L57.2,-11M57.2,-11L76.2,0M76.2,0L95.3,-11M93.7,-11L93.7,-27.2M96.8,-11L96.8,-27.2M95.3,-11L108.5,-3.3M124.4,-5.8L129.2,-8.6"/><path class="bd hl" d="M-61.8,-8.3L-76.2,0M-74.7,0L-74.7,16.2M-77.8,0L-77.8,16.2M-76.2,0L-90.1,-8"/><text class="at" x="-2.9" y="25.6">SH</text><text class="at hl" x="-60.1" y="-7.4">S</text><text class="at hl" x="-79.9" y="25.6">O</text><text class="at hl" x="-91.8" y="-7.4" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="91.5" y="-29.4">O</text><text class="at" x="110.2" y="3.6">NH</text><text class="at" x="130.9" y="-9.6">Lys–E2</text></g></g><text class="mn" x="528" y="129.6" text-anchor="middle">acetyl-dihydrolipoamid</text>
+<g class="mol" transform="translate(528,216)"><g transform="translate(-48.8,5.5)"><path class="bd" d="M0,0L0,16.2M0,0L-19.1,-11M-19.1,-11L-38.1,0M-38.1,0L-52.5,-8.3M0,0L19.1,-11M19.1,-11L38.1,0M38.1,0L57.2,-11M57.2,-11L76.2,0M76.2,0L95.3,-11M93.7,-11L93.7,-27.2M96.8,-11L96.8,-27.2M95.3,-11L108.5,-3.3M124.4,-5.8L129.2,-8.6"/><text class="at hl" x="-2.9" y="25.6">SH</text><text class="at hl" x="-54.2" y="-7.4" text-anchor="end">HS</text><text class="at" x="91.5" y="-29.4">O</text><text class="at" x="110.2" y="3.6">NH</text><text class="at" x="130.9" y="-9.6">Lys–E2</text></g></g><text class="mn" x="528" y="259.6" text-anchor="middle">dihydrolipoamid (redukovaný)</text>
+<path class="rx" d="M218.6,80L377.1,80" marker-end="url(#fig-pdh-komplex-sip)"/><text class="enz" x="297.9" y="69.9" text-anchor="middle"><tspan class="kr">1</tspan> E1 → E2</text><path class="koa" d="M266.5,95Q266.5,80 297.9,80"/><rect class="koe" x="222.6" y="98" width="87.8" height="13" rx="2"/><text class="koet" x="266.5" y="107.8" text-anchor="middle">hydroxyetyl-TDP</text><path class="koa" d="M297.9,80Q329.2,80 329.2,95" marker-end="url(#fig-pdh-komplex-sip-koe)"/><rect class="koe" x="315.4" y="98" width="27.6" height="13" rx="2"/><text class="koet" x="329.2" y="107.8" text-anchor="middle">TDP</text>
+<path class="rx" d="M528,136.4L528,178.4" marker-end="url(#fig-pdh-komplex-sip)"/><text class="enz" x="521" y="160.1" text-anchor="end"><tspan class="kr">2</tspan> E2</text><path class="koa" d="M543,147.4Q528,147.4 528,157.4"/><rect class="koe" x="546" y="140.9" width="45.5" height="13" rx="2"/><text class="koet" x="568.8" y="150.7" text-anchor="middle">CoA–SH</text><path class="koa" d="M528,157.4Q528,167.4 543,167.4" marker-end="url(#fig-pdh-komplex-sip-koe)"/><rect class="koe" x="546" y="160.9" width="58" height="13" rx="2"/><text class="koet" x="575" y="170.7" text-anchor="middle">acetyl-CoA</text>
+<path class="rx" d="M398.4,216Q120,216 120,140.3" marker-end="url(#fig-pdh-komplex-sip)"/><text class="enz" x="184.8" y="212" text-anchor="middle"><tspan class="kr">3</tspan> E3</text><path class="koa" d="M213.5,188Q209.5,202.5 189.6,197.1"/><rect class="koe" x="202.8" y="169" width="28.2" height="13" rx="2"/><text class="koet" x="216.9" y="178.8" text-anchor="middle">FAD</text><path class="koa" d="M189.6,197.1Q169.7,191.7 173.6,177.2" marker-end="url(#fig-pdh-komplex-sip-koe)"/><rect class="koe" x="157.4" y="156.7" width="40" height="13" rx="2"/><text class="koet" x="177.4" y="166.5" text-anchor="middle">FADH₂</text>
+<text class="rk-n" x="14" y="278">1. Zvyšok z tiamínu prejde na rameno a pri tom sa oxiduje na acetyl; disulfid sa otvorí.</text>
+<text class="rk-n" x="14" y="293">2. Acetyl preskočí na koenzým A – vznikne acetyl-CoA a na ramene ostanú dve SH-skupiny.</text>
+<text class="rk-n" x="14" y="308">3. E3 disulfid znova zatvorí; vodíky vezme FAD a hneď ich odovzdá ďalej: <tspan class="b">FADH₂ + NAD⁺ → FAD + NADH + H⁺</tspan>.</text>
+<text class="rk-n" x="26" y="321">FAD z enzýmu neodchádza, von ide až NADH.</text>
+</g>
+</svg>

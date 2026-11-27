@@ -1,0 +1,31 @@
+nazov: 3-hydroxy-3-metylglutaryl-CoA
+skratka: HMG-CoA
+sumarny: C27H44N7O20P3S
+smiles: C[C@](O)(CC(=O)[O-])CC(=O)S[Xe]
+zdroj: PubChem CID 445127 (HMG-CoA, C27H44N7O20P3S) · overené 2026-11-13
+projekcia: skeletálny vzorec, (S)-forma, karboxyl ako anión; koenzým A skrátene ako CoA · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a C1 CH_3 0.788 -0.722
+a C2 . 0.289 0.144
+a C3 . 1.155 0.643
+a C4 . 2.021 0.143
+a O1 O 2.020 -0.857
+a O2 O^- 2.887 0.642
+a C5 . -0.577 0.645
+a C6 . -1.443 0.146
+a O3 O -1.444 -0.855
+a S1 S -2.309 0.646
+a Xe1 CoA -3.651 -0.127
+a O4 HO -0.212 -0.722 <
+b C2 C1 h
+b C2 C3
+b C3 C4
+b C4 O1 2
+b C4 O2
+b C2 C5
+b C5 C6
+b C6 O3 2
+b C6 S1
+b S1 Xe1
+b C2 O4

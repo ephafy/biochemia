@@ -1,0 +1,21 @@
+{
+  "titul": "Reverzný transport cholesterolu. Pečeň a črevo vylúčia apoA-I, ktorý s fosfolipidmi vytvorí chudobné a diskovité HDL. Bunka v tkanive pomocou transportéra ABCA1 a ATP presunie voľný cholesterol na povrch membrány, kde ho HDL prevezme. LCAT, ktorú aktivuje apoA-I, cholesterol hneď esterifikuje acylom z lecitínu; ester odíde do jadra častice, lyzolecitín na albumín. Z disku tak vznikne guľovitá HDL3 a z nej HDL2 bohatá na estery. Estery odovzdá HDL2 cez receptor SR-B1 pečeni a tkanivám, ktoré tvoria steroidné hormóny; časť ich CETP prenesie do VLDL výmenou za triacylglyceroly, a tie sa do pečene vrátia cez LDL.",
+  "sirka": 720,
+  "nadpis": "REVERZNÝ TRANSPORT: Z TKANÍV DO PEČENE",
+  "rady": [
+    [ { "id": "tk", "nazov": "BUNKA V TKANIVE", "text": ["ABCA1 + ATP: voľný cholesterol", "na vonkajšiu stranu membrány"], "trieda": "bx-c" },
+      { "id": "nas", "nazov": "NASCENTNÉ HDL", "text": ["apoA-I z pečene a čreva", "+ fosfolipidy = disk"] } ],
+    { "uzly": [ { "id": "lcat", "nazov": "LCAT (AKTIVUJE JU APOA-I)", "text": ["cholesterol + lecitín → ester do jadra", "+ lyzolecitín (odvezie albumín)"], "trieda": "bx-m" } ], "plne": false },
+    { "uzly": [ { "id": "hdl", "nazov": "HDL3 → HDL2", "text": ["guľa, ktorá sa plní estermi"] } ], "plne": false },
+    [ { "id": "srb1", "nazov": "PEČEŇ, NADOBLIČKY, GONÁDY", "text": ["SR-B1 vezme estery, častica sa vráti", "→ žlč a žlčové kyseliny, hormóny"], "trieda": "bx-c" },
+      { "id": "cetp", "nazov": "CETP", "text": ["estery do VLDL za TAG", "→ IDL, LDL → pečeň"] } ]
+  ],
+  "sipky": [
+    { "od": "tk", "do": "nas", "popis": "cholesterol" },
+    { "od": "nas", "do": "lcat" },
+    { "od": "lcat", "do": "hdl" },
+    { "od": "hdl", "do": "srb1" },
+    { "od": "hdl", "do": "cetp" }
+  ],
+  "pata": "esterifikácia drží voľný cholesterol v HDL nízko – preto ďalší odteká z buniek do častice"
+}

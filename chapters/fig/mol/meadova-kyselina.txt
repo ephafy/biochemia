@@ -1,0 +1,50 @@
+nazov: Meadova kyselina
+skratka: 20:3 ω-9
+sumarny: C20H33O2-
+smiles: CCCCCCCC/C=C\C/C=C\C/C=C\CCCC(=O)[O-]
+zdroj: PubChem CID 5312531 (Mead Acid, C20H34O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -5.083 2.331 <
+a C2 . -4.216 1.833
+a C3 . -3.351 2.334
+a C4 . -2.484 1.836
+a C5 . -1.619 2.338
+a C6 . -0.752 1.839
+a C7 . 0.113 2.341
+a C8 . 0.980 1.843
+a C9 . 1.845 2.344
+a C10 . 2.712 1.846
+a C11 . 2.714 0.846
+a C12 . 3.581 0.348
+a C13 . 3.584 -0.652
+a C14 . 2.719 -1.154
+a C15 . 2.721 -2.154
+a C16 . 1.856 -2.655
+a C17 . 0.988 -2.157
+a C18 . 0.123 -2.659
+a C19 . -0.744 -2.160
+a C20 . -1.609 -2.662
+a O1 O -1.607 -3.662
+a O2 ^-O -2.476 -2.164 <
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12
+b C12 C13 2l
+b C13 C14
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2

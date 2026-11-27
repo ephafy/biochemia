@@ -1,0 +1,37 @@
+nazov: dodeka-2,6-dienoyl-CoA
+skratka: 12:2 trans-Δ2, cis-Δ6
+sumarny: C12H19OS-CoA
+smiles: CCCCC/C=C\CC/C=C/C(=O)S[Xe]
+zdroj: PubChem CID 5280450 (Linoleic Acid, C18H32O2) · overené 2026-11-22
+projekcia: skeletálny vzorec; medziprodukt β-oxidácie linoleátu, koenzým A skrátene ako CoA · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a C1 H_3C -4.731 1.676 <
+a C2 . -3.864 2.174
+a C3 . -2.999 1.673
+a C4 . -2.132 2.171
+a C5 . -1.267 1.669
+a C6 . -0.400 2.167
+a C7 . 0.465 1.666
+a C8 . 0.463 0.666
+a C9 . 1.328 0.164
+a C10 . 1.326 -0.836
+a C11 . 2.191 -1.338
+a C12 . 2.189 -2.338
+a O1 O 1.322 -2.836
+a S1 S 3.054 -2.839
+a Xe1 CoA 3.051 -4.259
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10
+b C10 C11 2r
+b C11 C12
+b C12 O1 2
+b C12 S1
+b S1 Xe1

@@ -1,0 +1,21 @@
+{
+  "titul": "Od LDL v krvi k aterosklerotickému plátu. Lipoproteíny s apoB – hlavne LDL, najmä malé a husté a lipoproteín(a) – prenikajú do intimy tepny a viažu sa na proteoglykány. Oxidačný stres v nich zoxiduje lipidy aj apoB. Poškodený endotel priláka monocyty, ktoré sa v intime zmenia na makrofágy. Bunky s dostatkom cholesterolu LDL-receptory stiahnu, ale skevendžerové receptory makrofágov pohlcujú oxidované LDL bez obmedzenia. Makrofág hromadí estery cholesterolu a stane sa penovou bunkou; penové bunky tvoria tukový prúžok. Cytokíny privolajú hladkú svalovinu, ktorá vytvorí väzivovú čiapočku; keď sa stenčí a praskne, na plát nasadne trombus.",
+  "sirka": 720,
+  "nadpis": "LIPOPROTEÍN S APOB → STENA → PENOVÁ BUNKA → PLÁT",
+  "rady": [
+    { "uzly": [ { "id": "krv", "nazov": "KRV: VEĽA LIPOPROTEÍNOV S APOB", "text": ["LDL, malé denzné LDL, Lp(a), zvyšky"] } ], "plne": false },
+    { "uzly": [ { "id": "intima", "nazov": "INTIMA TEPNY", "text": ["väzba na proteoglykány", "oxidácia lipidov a apoB → oxLDL"], "trieda": "bx-m" } ], "plne": false },
+    [ { "id": "ldlr", "nazov": "LDL-RECEPTOR", "text": ["pri dostatku cholesterolu", "v bunke ubudne – spätná väzba"] },
+      { "id": "makro", "nazov": "MAKROFÁG (Z MONOCYTU)", "text": ["skevendžerové receptory SR-A", "berú oxLDL bez spätnej väzby"], "trieda": "bx-m" } ],
+    { "uzly": [ { "id": "pena", "nazov": "PENOVÁ BUNKA → TUKOVÝ PRÚŽOK", "text": ["estery cholesterolu v kvapkách (ACAT)"] } ], "plne": false },
+    { "uzly": [ { "id": "plat", "nazov": "PLÁT", "text": ["hladká svalovina, kolagén, väzivová čiapočka", "prasknutie → trombus → infarkt, mozgová príhoda"], "trieda": "bx-c" } ], "plne": false }
+  ],
+  "sipky": [
+    { "od": "krv", "do": "intima" },
+    { "od": "intima", "do": "ldlr", "popis": "natívne LDL", "styl": "arwd" },
+    { "od": "intima", "do": "makro", "popis": "oxLDL" },
+    { "od": "makro", "do": "pena" },
+    { "od": "pena", "do": "plat" }
+  ],
+  "pata": "HDL ide opačným smerom – berie cholesterol z buniek steny (11.5)"
+}

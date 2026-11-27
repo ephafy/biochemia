@@ -1,0 +1,33 @@
+nazov: kyselina acetylsalicylová
+skratka: aspirín
+sumarny: C9H8O4
+smiles: CC(=O)OC1=CC=CC=C1C(=O)O
+zdroj: PubChem CID 2244 (Aspirin, C9H8O4) · overené 2026-11-22
+projekcia: skeletálny vzorec, neionizovaná forma (ako liečivo) · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -2.664 -0.313 <
+a C2 . -1.799 0.189
+a O1 O -1.801 1.189
+a O2 O -0.932 -0.310
+a C3 . -0.067 0.192
+a C4 . -0.069 1.192
+a C5 . 0.796 1.694
+a C6 . 1.663 1.196
+a C7 . 1.665 0.196
+a C8 . 0.800 -0.306
+a C9 . 0.802 -1.306
+a O3 O -0.063 -1.808
+a O4 OH 1.669 -1.804
+b C1 C2
+b C2 O1 2
+b C2 O2
+b O2 C3
+b C3 C4 2l
+b C4 C5
+b C5 C6 2l
+b C6 C7
+b C7 C8 2l
+b C8 C9
+b C9 O3 2
+b C9 O4
+b C8 C3

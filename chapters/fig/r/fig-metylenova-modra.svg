@@ -1,0 +1,148 @@
+<svg width="674" height="200" xmlns="http://www.w3.org/2000/svg" viewBox="2 36.5 674.4 199.8" data-vb="2 36.5 674.4 199.8" role="img" aria-labelledby="t-metylenova-modra">
+<style data-standalone="1">
+svg{--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,#201e1d 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,#2d2b2b 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,#2d2b2b 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,#2d2b2b 22%,transparent);--color-accent:#2a66ab;--color-accent-2:#c23a55;--color-accent-100:#eef4fb;--color-accent-200:#dae7f6;--color-accent-300:#b7d0ec;--color-accent-400:#8bb2de;--color-accent-500:#5c91cd;--color-accent-600:#3774b9;--color-accent-700:#265c9c;--color-accent-800:#1b4372;--color-accent-900:#112a48;--color-accent-2-100:#fdf0f2;--color-accent-2-200:#f9dce1;--color-accent-2-300:#f2b9c3;--color-accent-2-400:#e88c9c;--color-accent-2-500:#d95f76;--color-accent-2-600:#c23a55;--color-accent-2-700:#9f2b43;--color-accent-2-800:#742032;--color-accent-2-900:#46131e;--site-accent:#2a66ab;--site-accent-2:#c23a55;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:#fff;stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:#fff;stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:#3a2d00}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:#fff;stroke-width:1.3}
+.rk-b path{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:#fff;stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="t-metylenova-modra">Metylénová modrá ako umelý akceptor vodíka. Oxidovaná forma je modrá. Keď v skúmavke beží dehydrogenácia, farbivo prijme vodíky zo substrátu a zmení sa na bezfarebnú leukoformu. Kyslík zo vzduchu ju bez enzýmu oxiduje späť a roztok znova zmodrie. Výrez: v erytrocyte sa metylénová modrá redukuje pomocou NADPH z pentózofosfátovej dráhy a jej leukoforma vracia železo methemoglobínu do dvojmocného stavu.</title>
+<defs><marker id="fig-metylenova-modra-sip" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk" d="M0,0L8,3.5L0,7z"/></marker><marker id="fig-metylenova-modra-sip-koe" viewBox="0 0 7 6" refX="6.4" refY="3" markerWidth="7" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-koe" d="M0,0L7,3L0,6z"/></marker><marker id="fig-metylenova-modra-sip-nv" viewBox="0 0 11 10" refX="4" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-nv" d="M0,0L11,5L0,10z"/></marker></defs>
+<g class="mol" transform="translate(150,84)"><g transform="translate(-40.1,-1.1)"><path class="bd" d="M0.8,-20.7L-18.3,-9.7M-0.8,-23.3L-19.8,-12.3M-19.1,-11L-19.1,11M-18.3,9.7L0.8,20.7M-19.8,12.3L-0.8,23.3M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M77,-23.3L96,-12.3M75.4,-20.7L94.5,-9.7M95.3,-11L95.3,11M95.3,11L76.2,22M75.4,23.3L56.4,12.3M77,20.7L57.9,9.7M57.2,11L57.2,-11M57.2,-11L76.2,-22M19.1,-11L32.3,-18.7M19.1,11L33.5,19.3M42.7,19.3L57.2,11M-19.1,11L-32.3,18.7M96,9.7L109.3,17.3M94.5,12.3L107.7,20"/><path class="bd hl" d="M44.7,-20L57.9,-12.3M43.1,-17.3L56.4,-9.7"/><text class="at hl" x="34" y="-18.4">N</text><text class="at" x="35.2" y="25.6">S</text><text class="at" x="-34" y="25.6" text-anchor="end">(H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C)</tspan><tspan class="ix" dy="2.6">2</tspan><tspan dy="-2.6">N</tspan></text><text class="at" x="110.2" y="25.6">N<tspan class="ix" dy="-3.9">+</tspan><tspan dy="3.9">(CH</tspan><tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">)</tspan><tspan class="ix" dy="2.6">2</tspan></text></g></g><text class="mn" x="150" y="123.2" text-anchor="middle">metylénová modrá – modrá</text>
+<g class="mol" transform="translate(552,84)"><g transform="translate(-38.1,-1.1)"><path class="bd" d="M0.8,-20.7L-18.3,-9.7M-0.8,-23.3L-19.8,-12.3M-19.1,-11L-19.1,11M-18.3,9.7L0.8,20.7M-19.8,12.3L-0.8,23.3M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M77,-23.3L96,-12.3M75.4,-20.7L94.5,-9.7M95.3,-11L95.3,11M96,12.3L77,23.3M94.5,9.7L75.4,20.7M76.2,22L57.2,11M55.6,11L55.6,-11M58.7,11L58.7,-11M57.2,-11L76.2,-22M19.1,-11L32.3,-18.7M48.1,-16.2L57.2,-11M19.1,11L33.5,19.3M42.7,19.3L57.2,11M-19.1,11L-32.3,18.7M95.3,11L108.5,18.7"/><text class="at hl" x="34" y="-18.4">NH</text><text class="at" x="35.2" y="25.6">S</text><text class="at" x="-34" y="25.6" text-anchor="end">(H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C)</tspan><tspan class="ix" dy="2.6">2</tspan><tspan dy="-2.6">N</tspan></text><text class="at" x="110.2" y="25.6">N(CH<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">)</tspan><tspan class="ix" dy="2.6">2</tspan></text></g></g><text class="mn" x="552" y="123.2" text-anchor="middle">leukoforma – bezfarebná</text>
+<path class="rx" d="M280.1,66L423.9,66" marker-end="url(#fig-metylenova-modra-sip)"/><text class="enz" x="352" y="55.9" text-anchor="middle">dehydrogenáza: substrát odovzdá 2 H</text>
+<path class="rx" d="M423.9,102L280.1,102" marker-end="url(#fig-metylenova-modra-sip)"/><text class="enz" x="352" y="117.4" text-anchor="middle">kyslík zo vzduchu (bez enzýmu)</text>
+<text class="lblb" x="351" y="88" text-anchor="middle">⟳</text>
+<text class="sub" x="350" y="190" text-anchor="middle">odfarbenie = v skúmavke beží dehydrogenácia · zmodranie = pribudol kyslík</text>
+<g class="rk" data-rk="methb" role="button" tabindex="0" aria-expanded="false"><title>Rozbaliť podrobnosti: farbivo ako liek pri methemoglobinémii</title><g class="rk-b"><circle cx="618" cy="186" r="6.3"/><path d="M614.9,186H621.1"/><path class="rk-v" d="M618,182.9V189.1"/></g></g>
+<path class="rx" d="M14,218L36,218" marker-end="url(#fig-metylenova-modra-sip)"/><text class="sub" x="43" y="221.3">premena</text><text class="enz" x="99.9" y="221.3">enzým</text><text class="at hl" x="145.9" y="221.6">O</text><text class="sub" x="164.9" y="221.3">skupina, o ktorú v reakcii ide</text><g class="rk-b"><circle cx="320.6" cy="218" r="6.3"/><path d="M317.5,218H323.7"/><path class="rk-v" d="M320.6,214.9V221.1"/></g><text class="sub" x="333.1" y="221.3">klik rozbalí podrobnosti</text>
+
+<g class="rk-panel" data-rk-panel="methb" data-h="232" transform="translate(0,236.3)"><rect class="rk-bg" x="2" y="0" width="674.4" height="232"/><path class="rk-line" d="M2,.75H676.4"/><text class="rk-t" x="14" y="17">Farbivo ako liek: tri spriahnuté kolesá v erytrocyte</text><g class="rk rk-x is-open" data-rk="methb" role="button" tabindex="0" aria-label="Zavrieť výrez"><title>Zavrieť</title><circle cx="662.4" cy="13" r="7.5"/><path d="M659.4,10l6,6m0,-6l-6,6"/></g>
+<rect class="bx-c" x="44" y="46.8" width="104" height="22.5" rx="3"/><text class="lblb" x="96" y="61.8" text-anchor="middle">glukóza-6-fosfát</text>
+<a class="rk-a" href="05_pentozy_fruktoza_galaktoza.html#fig-nadph-glutation"><title>Kapitola 5: NADPH v erytrocyte</title><rect class="bx-k" x="515.2" y="46.8" width="133.6" height="22.5" rx="3"/><text class="lblb" x="582" y="61.8" text-anchor="middle">6-fosfoglukonolaktón</text><g class="rk-b rk-l"><circle cx="647.8" cy="47.8" r="6.3"/><path d="M644.6,47.8H650.8M648.4,45.2L651,47.8L648.4,50.4"/></g></a>
+<path class="rx nv" d="M152,58L504.7,58" marker-end="url(#fig-metylenova-modra-sip-nv)"/><text class="enz" x="331.6" y="46.4" text-anchor="middle">glukóza-6-fosfátdehydrogenáza</text><path class="koa" d="M308.3,73Q308.3,58 331.6,58"/><rect class="koe" x="288.7" y="76" width="39.2" height="13" rx="2"/><text class="koet" x="308.3" y="85.8" text-anchor="middle">NADP⁺</text><path class="koa" d="M331.6,58Q354.9,58 354.9,73" marker-end="url(#fig-metylenova-modra-sip-koe)"/><rect class="koe" x="332.9" y="76" width="43.9" height="13" rx="2"/><text class="koet" x="354.9" y="85.8" text-anchor="middle">NADPH</text>
+<rect class="bx-k" x="37" y="116.8" width="118" height="22.5" rx="3"/><text class="lblb" x="96" y="131.8" text-anchor="middle">metylénová modrá</text>
+<rect class="bx-c" x="541.9" y="116.8" width="80.2" height="22.5" rx="3"/><text class="lblb" x="582" y="131.8" text-anchor="middle">leukoforma</text>
+<path class="rx" d="M159,128L537.9,128" marker-end="url(#fig-metylenova-modra-sip)"/><path class="koa" d="M325.2,143Q325.2,128 348.5,128"/><rect class="koe" x="303.2" y="146" width="43.9" height="13" rx="2"/><text class="koet" x="325.2" y="155.8" text-anchor="middle">NADPH</text><path class="koa" d="M348.5,128Q371.7,128 371.7,143" marker-end="url(#fig-metylenova-modra-sip-koe)"/><rect class="koe" x="352.1" y="146" width="39.2" height="13" rx="2"/><text class="koet" x="371.7" y="155.8" text-anchor="middle">NADP⁺</text>
+<rect class="bx-m" x="514.4" y="180.5" width="135.2" height="35" rx="3"/><text class="lblb" x="582" y="195.6" text-anchor="middle">methemoglobín (Fe³⁺)</text><text class="lblb" x="582" y="208.1" text-anchor="middle">kyslík neviaže</text>
+<rect class="bx-c" x="38.9" y="186.8" width="114.2" height="22.5" rx="3"/><text class="lblb" x="96" y="201.8" text-anchor="middle">hemoglobín (Fe²⁺)</text>
+<path class="rx" d="M510.4,198L157.1,198" marker-end="url(#fig-metylenova-modra-sip)"/><path class="koa" d="M376.1,213Q376.1,198 333.8,198"/><rect class="koe" x="344.4" y="216" width="63.4" height="13" rx="2"/><text class="koet" x="376.1" y="225.8" text-anchor="middle">leukoforma</text><path class="koa" d="M333.8,198Q291.4,198 291.4,213" marker-end="url(#fig-metylenova-modra-sip-koe)"/><rect class="koe" x="243.3" y="216" width="96.1" height="13" rx="2"/><text class="koet" x="291.4" y="225.8" text-anchor="middle">metylénová modrá</text>
+<text class="t-inh" x="340" y="166" text-anchor="middle">deficit dehydrogenázy: NADPH chýba → farbivo ostane oxidované a samo zaťaží krvinku</text>
+</g>
+</svg>

@@ -1,0 +1,162 @@
+<svg width="700" height="592" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 592" data-vb="0 0 700 592" role="img" aria-labelledby="t-prenasace-vodika">
+<style data-standalone="1">
+svg{--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,#201e1d 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,#2d2b2b 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,#2d2b2b 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,#2d2b2b 22%,transparent);--color-accent:#2a66ab;--color-accent-2:#c23a55;--color-accent-100:#eef4fb;--color-accent-200:#dae7f6;--color-accent-300:#b7d0ec;--color-accent-400:#8bb2de;--color-accent-500:#5c91cd;--color-accent-600:#3774b9;--color-accent-700:#265c9c;--color-accent-800:#1b4372;--color-accent-900:#112a48;--color-accent-2-100:#fdf0f2;--color-accent-2-200:#f9dce1;--color-accent-2-300:#f2b9c3;--color-accent-2-400:#e88c9c;--color-accent-2-500:#d95f76;--color-accent-2-600:#c23a55;--color-accent-2-700:#9f2b43;--color-accent-2-800:#742032;--color-accent-2-900:#46131e;--site-accent:#2a66ab;--site-accent-2:#c23a55;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:#fff;stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:#fff;stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:#3a2d00}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:#fff;stroke-width:1.3}
+.rk-b path{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:#fff;stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="t-prenasace-vodika">Tri prenášače vodíka. Vľavo celý vzorec NAD+: nikotínamid na ribóze a adenozín, spojené difosfátom; NADP+ má navyše fosfát na 2′-hydroxyle ribózy adenozínu. Vpravo hore pracovná časť NAD+: nikotínamidový kruh prijme hydridový ión, teda dva elektróny a jeden protón, na uhlík 4; druhý protón ostane v roztoku. Vpravo v strede flavín FAD a FMN: izoaloxazínový kruh prijme dva vodíky na dusíky 1 a 5. Vpravo dole koenzým Q: chinón prijme dva vodíky a zmení sa na ubichinol. Výrez: celý vzorec FAD – izoaloxazínový kruh, ribitol, difosfát a adenozín.</title>
+<defs><marker id="fig-prenasace-vodika-sip" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk" d="M0,0L8,3.5L0,7z"/></marker><marker id="fig-prenasace-vodika-sip-koe" viewBox="0 0 7 6" refX="6.4" refY="3" markerWidth="7" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-koe" d="M0,0L7,3L0,6z"/></marker><marker id="fig-prenasace-vodika-sip-n" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-n" d="M0,0L8,3.5L0,7z"/></marker></defs>
+<g class="mol" transform="translate(118,262)"><g transform="translate(-14.7,-37)"><path class="bd" d="M-35.2,-2.2L-5.4,-17.5M5.4,-17.5L35.2,-2.2M19.4,16.7L19.4,25.9M-19.4,16.7L-19.4,25.9M-35.2,-2.2L-35.2,-11.4M-35.2,123.2L-5.4,107.9M5.4,107.9L35.2,123.2M19.4,142.1L19.4,151.3M-19.4,142.1L-19.4,151.3M-35.2,123.2L-35.2,114M-47.8,-17.2L-66.9,-17.2M-73.7,-10.4L-73.7,39.7M-73.7,51.3L-73.7,101.4M-66.9,108.2L-47.8,108.2M44.2,-24.2L53.5,-29.5M45.8,-21.5L55,-26.8M54.3,-28.2L54.3,-50.2M53.5,-48.8L34.4,-59.8M55,-51.5L36,-62.5M35.2,-61.2L16.1,-50.2M17.7,-50.2L17.7,-28.2M14.6,-50.2L14.6,-28.2M16.1,-28.2L29.4,-20.5M35.2,-2.2L35.2,-11.4M54.3,-50.2L73.3,-61.2M71.8,-61.2L71.8,-77.4M74.9,-61.2L74.9,-77.4M73.3,-61.2L86.6,-53.5M41,104L53,95.3M51.5,95.8L44.7,74.9M54.5,94.8L47.7,73.9M46.2,74.4L30,74.4M23.8,80.7L18.9,95.8M20.8,79.7L15.9,94.8M17.4,95.3L29.4,104M46.2,74.4L60.9,58M61.2,56.5L77,59.9M60.6,59.6L76.3,62.9M84.3,68.4L89.2,83.5M90.4,84.6L80.9,95.1M88.1,82.5L78.6,93M68.7,98.6L53,95.3M60.9,58L56,42.9M35.2,123.2L35.2,114"/><path class="bd bb" d="M19.4,16.7L-19.4,16.7M19.4,142.1L-19.4,142.1"/><path class="wg" d="M35.2,-2.2L20.8,17.9L17.9,15.5z"/><path class="wg" d="M-35.2,-2.2L-17.9,15.5L-20.8,17.9z"/><path class="wg" d="M35.2,123.2L20.8,143.3L17.9,140.9z"/><path class="wg" d="M-35.2,123.2L-17.9,140.9L-20.8,143.3z"/><text class="at" x="-3.7" y="-16.6">O</text><text class="at" x="15.6" y="35.3">OH</text><text class="at" x="-15.6" y="35.3" text-anchor="end">HO</text><text class="at" x="-46.1" y="-13.6">OCH<tspan class="ix" dy="2.6">2</tspan></text><text class="at" x="-3.7" y="108.8">O</text><text class="at" x="15.6" y="160.7">OH</text><text class="at" x="-15.6" y="160.7" text-anchor="end">HO</text><text class="at" x="-46.1" y="111.8">OCH<tspan class="ix" dy="2.6">2</tspan></text><circle class="pc" cx="-73.7" cy="-17.2" r="6.2"/><text class="at pt" x="-73.7" y="-13.9" text-anchor="middle">P</text><text class="at" x="-77.4" y="49.1">O</text><circle class="pc" cx="-73.7" cy="108.2" r="6.2"/><text class="at pt" x="-73.7" y="111.5" text-anchor="middle">P</text><text class="at" x="31.1" y="-13.6">N<tspan class="ix" dy="-3.9">+</tspan></text><text class="at" x="69.6" y="-79.6">O</text><text class="at" x="88.3" y="-46.6">NH<tspan class="ix" dy="2.6">2</tspan></text><text class="at" x="31.1" y="111.8">N</text><text class="at" x="20.1" y="78">N</text><text class="at" x="70.4" y="103.5">N</text><text class="at" x="78.3" y="66.2">N</text><text class="at" x="50" y="40.7">NH<tspan class="ix" dy="2.6">2</tspan></text></g></g>
+<text class="mn" x="118" y="24" text-anchor="middle">NAD⁺ – celá molekula</text>
+<text class="sub" x="198" y="96">nikotínamid</text>
+<text class="sub" x="198" y="108">(vitamín B₃)</text>
+<text class="sub" x="41.6" y="274.6">difosfát</text>
+<text class="sub" x="196" y="300">adenozín</text>
+<path class="vz" d="M182.7,416.1 L134.7,390.1" marker-end="url(#fig-prenasace-vodika-sip-n)"/>
+<text class="sub" x="186.7" y="422.1">v NADP⁺ je tu fosfát</text>
+<g class="mol" transform="translate(400,84)"><g transform="translate(-27.5,0)"><path class="bd" d="M9,15L18.3,9.7M10.6,17.7L19.8,12.3M19.1,11L19.1,-11M18.3,-9.7L-0.8,-20.7M19.8,-12.3L0.8,-23.3M0,-22L-19.1,-11M-17.5,-11L-17.5,11M-20.6,-11L-20.6,11M-19.1,11L-5.8,18.7M0,27.8L0,38.2M19.1,-11L38.1,-22M36.6,-22L36.6,-38.2M39.7,-22L39.7,-38.2M38.1,-22L51.4,-14.3"/><path class="bd hl" d="M0,-22L0,-38.2"/><text class="at" x="-4.1" y="25.6">N<tspan class="ix" dy="-3.9">+</tspan></text><text class="at" x="-3.8" y="47.6">R</text><text class="at" x="34.4" y="-40.4">O</text><text class="at" x="53.1" y="-7.4">NH<tspan class="ix" dy="2.6">2</tspan></text><text class="at hl" x="-4.4" y="-40.4">H</text></g></g><text class="mn" x="400" y="144.1" text-anchor="middle">NAD⁺ (oxidovaný)</text>
+<g class="mol" transform="translate(612,84)"><g transform="translate(-27.5,0)"><path class="bd" d="M5.8,18.7L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M0,-22L-19.1,-11M-17.5,-11L-17.5,11M-20.6,-11L-20.6,11M-19.1,11L-5.8,18.7M0,27.8L0,38.2M19.1,-11L38.1,-22M36.6,-22L36.6,-38.2M39.7,-22L39.7,-38.2M38.1,-22L51.4,-14.3"/><path class="bd hl" d="M0,-22L7.7,-35.3M0,-22L-7.7,-35.3"/><text class="at" x="-4.1" y="25.6">N</text><text class="at" x="-3.8" y="47.6">R</text><text class="at" x="34.4" y="-40.4">O</text><text class="at" x="53.1" y="-7.4">NH<tspan class="ix" dy="2.6">2</tspan></text><text class="at hl" x="6.6" y="-37.5">H</text><text class="at hl" x="-15.4" y="-37.5">H</text></g></g><text class="mn" x="612" y="144.1" text-anchor="middle">NADH (redukovaný)</text>
+<path class="rx" d="M460.5,78L547.2,78" marker-end="url(#fig-prenasace-vodika-sip)" marker-start="url(#fig-prenasace-vodika-sip)"/><path class="koa" d="M484.8,63Q484.8,78 503.9,78" marker-start="url(#fig-prenasace-vodika-sip-koe)"/><rect class="koe" x="451.7" y="47" width="66.2" height="13" rx="2"/><text class="koet" x="484.8" y="56.8" text-anchor="middle">H⁻ (2 e⁻ + H⁺)</text>
+<text class="sub" x="506" y="118" text-anchor="middle">druhý H⁺ ostane v roztoku</text>
+<g class="rk" data-rk="fad" role="button" tabindex="0" aria-expanded="false"><title>Rozbaliť podrobnosti: FAD (oxidovaný)</title><rect class="rk-hit" x="316.7" y="223.9" width="150.6" height="101" rx="3"/><g class="mol" transform="translate(392,268) scale(0.82)"><g transform="translate(-31.8,0)"><path class="bd" d="M0.8,-20.7L-18.3,-9.7M-0.8,-23.3L-19.8,-12.3M-19.1,-11L-19.1,11M-18.3,9.7L0.8,20.7M-19.8,12.3L-0.8,23.3M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M19.1,-11L32.3,-18.7M44.7,-20L57.9,-12.3M43.1,-17.3L56.4,-9.7M57.2,-11L57.2,11M57.2,11L43.9,18.7M32.3,18.7L19.1,11M57.9,9.7L71.2,17.3M56.4,12.3L69.6,20M57.2,-11L76.2,-22M76.2,-22L89.5,-14.3M95.3,-5.2L95.3,11M95.3,11L82,18.7M-19.1,-11L-32.9,-19M-19.1,11L-32.9,19M38.1,27.8L38.1,38.2M74.7,-22L74.7,-38.2M77.8,-22L77.8,-38.2M96,9.7L109.7,17.5M94.5,12.3L108.1,20.2"/><text class="at hl" x="34" y="-18.4">N</text><text class="at" x="34" y="25.6">N</text><text class="at hl" x="72.1" y="25.6">N</text><text class="at" x="91.2" y="-7.4">NH</text><text class="at" x="-34.6" y="-18.4" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="-34.6" y="25.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="34.3" y="47.6">R</text><text class="at" x="72.5" y="-40.4">O</text><text class="at" x="110.6" y="25.6">O</text></g></g><text class="mn" x="392" y="319.1" text-anchor="middle">FAD (oxidovaný)</text><g class="rk-b"><circle cx="466" cy="226" r="6.3"/><path d="M462.9,226H469.1"/><path class="rk-v" d="M466,222.9V229.1"/></g></g>
+<g class="mol" transform="translate(612,268) scale(0.82)"><g transform="translate(-31.8,0)"><path class="bd" d="M0.8,-20.7L-18.3,-9.7M-0.8,-23.3L-19.8,-12.3M-19.1,-11L-19.1,11M-18.3,9.7L0.8,20.7M-19.8,12.3L-0.8,23.3M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M19.1,-11L32.3,-18.7M48.1,-16.2L57.2,-11M58.7,-11L58.7,11M55.6,-11L55.6,11M57.2,11L43.9,18.7M32.3,18.7L19.1,11M57.2,11L70.4,18.7M57.2,-11L76.2,-22M76.2,-22L89.5,-14.3M95.3,-5.2L95.3,11M95.3,11L86.3,16.2M-19.1,-11L-32.9,-19M-19.1,11L-32.9,19M38.1,27.8L38.1,38.2M74.7,-22L74.7,-38.2M77.8,-22L77.8,-38.2M96,9.7L109.7,17.5M94.5,12.3L108.1,20.2"/><text class="at hl" x="34" y="-18.4">NH</text><text class="at" x="34" y="25.6">N</text><text class="at hl" x="72.1" y="25.6">NH</text><text class="at" x="91.2" y="-7.4">NH</text><text class="at" x="-34.6" y="-18.4" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="-34.6" y="25.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="34.3" y="47.6">R</text><text class="at" x="72.5" y="-40.4">O</text><text class="at" x="110.6" y="25.6">O</text></g></g><text class="mn" x="612" y="319.1" text-anchor="middle">FADH₂ (redukovaný)</text>
+<path class="rx" d="M474.3,268L529.7,268" marker-end="url(#fig-prenasace-vodika-sip)" marker-start="url(#fig-prenasace-vodika-sip)"/><path class="koa" d="M492,253Q492,268 502,268" marker-start="url(#fig-prenasace-vodika-sip-koe)"/><rect class="koe" x="480.2" y="237" width="23.7" height="13" rx="2"/><text class="koet" x="492" y="246.8" text-anchor="middle">2 H</text>
+<text class="sub" x="502" y="356" text-anchor="middle">riboflavín (B₂); pevne viazaný v enzýme; vie prijať aj jeden elektrón</text>
+<g class="mol" transform="translate(400,448) scale(0.9)"><g transform="translate(3.6,0)"><path class="bd" d="M0,-22L-19.1,-11M-17.5,-11L-17.5,11M-20.6,-11L-20.6,11M-19.1,11L0,22M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M-1.5,-22L-1.5,-38.2M1.6,-22L1.6,-38.2M1.6,22L1.5,38.2M-1.5,22L-1.6,38.2M-19.1,-11L-32.7,-18.9M-19.1,11L-32.7,18.9M19.1,11L32.6,18.8M19.1,-11L32.9,-19"/><text class="at hl" x="-3.7" y="-40.4">O</text><text class="at hl" x="-3.7" y="47.6">O</text><text class="at" x="-34.4" y="-18.4" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">CO</tspan></text><text class="at" x="-34.4" y="25.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">CO</tspan></text><text class="at" x="34.3" y="25.6">R</text><text class="at" x="34.6" y="-18.4">CH<tspan class="ix" dy="2.6">3</tspan></text></g></g><text class="mn" x="400" y="503.1" text-anchor="middle">ubichinón</text><text class="ms" x="400" y="513.9" text-anchor="middle">(Q)</text>
+<g class="mol" transform="translate(604,448) scale(0.9)"><g transform="translate(3.6,0)"><path class="bd" d="M0.8,-20.7L-18.3,-9.7M-0.8,-23.3L-19.8,-12.3M-19.1,-11L-19.1,11M-18.3,9.7L0.8,20.7M-19.8,12.3L-0.8,23.3M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M0,-22L0,-38.2M0,22L0,38.2M-19.1,-11L-32.7,-18.9M-19.1,11L-32.7,18.9M19.1,11L32.6,18.8M19.1,-11L32.9,-19"/><text class="at hl" x="-3.7" y="-40.4">OH</text><text class="at hl" x="-3.7" y="47.6">OH</text><text class="at" x="-34.4" y="-18.4" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">CO</tspan></text><text class="at" x="-34.4" y="25.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">CO</tspan></text><text class="at" x="34.3" y="25.6">R</text><text class="at" x="34.6" y="-18.4">CH<tspan class="ix" dy="2.6">3</tspan></text></g></g><text class="mn" x="604" y="503.1" text-anchor="middle">ubichinol</text><text class="ms" x="604" y="513.9" text-anchor="middle">(QH₂)</text>
+<path class="rx" d="M466,448L538,448" marker-end="url(#fig-prenasace-vodika-sip)" marker-start="url(#fig-prenasace-vodika-sip)"/><path class="koa" d="M492,433Q492,448 502,448" marker-start="url(#fig-prenasace-vodika-sip-koe)"/><rect class="koe" x="480.2" y="417" width="23.7" height="13" rx="2"/><text class="koet" x="492" y="426.8" text-anchor="middle">2 H</text>
+<text class="sub" x="502" y="540" text-anchor="middle">R = dlhý izoprenoidný reťazec – drží molekulu v membráne</text>
+<path class="vz" d="M300,30 L300,540"/>
+<path class="rx" d="M14,564L36,564" marker-end="url(#fig-prenasace-vodika-sip)" marker-start="url(#fig-prenasace-vodika-sip)"/><text class="sub" x="43" y="567.3">vratná reakcia</text><rect class="koe" x="125" y="557.5" width="27.6" height="13" rx="2"/><text class="koet" x="138.8" y="567.3" text-anchor="middle">ATP</text><text class="sub" x="159.8" y="567.3">koenzým, kosubstrát</text><text class="at hl" x="271.6" y="567.6">O</text><text class="sub" x="290.6" y="567.3">skupina, o ktorú v reakcii ide</text><path class="vz" d="M439.8,564L461.8,564" marker-end="url(#fig-prenasace-vodika-sip-n)"/><text class="sub" x="468.8" y="567.3">iný vplyv, signál</text><g class="rk-b"><circle cx="20.5" cy="581" r="6.3"/><path d="M17.4,581H23.6"/><path class="rk-v" d="M20.5,577.9V584.1"/></g><text class="sub" x="33" y="584.3">klik rozbalí podrobnosti</text>
+
+<g class="rk-panel" data-rk-panel="fad" data-h="326" transform="translate(0,592)"><rect class="rk-bg" x="0" y="0" width="700" height="326"/><path class="rk-line" d="M0,.75H700"/><text class="rk-t" x="12" y="17">FAD celý: čo sa skrýva za písmenom R</text><g class="rk rk-x is-open" data-rk="fad" role="button" tabindex="0" aria-label="Zavrieť výrez"><title>Zavrieť</title><circle cx="686" cy="13" r="7.5"/><path d="M683,10l6,6m0,-6l-6,6"/></g>
+<g class="mol" transform="translate(196,168)"><g transform="translate(-105.2,-72.1)"><path class="bd" d="M0.8,-20.7L-18.3,-9.7M-0.8,-23.3L-19.8,-12.3M-19.1,-11L-19.1,11M-18.3,9.7L0.8,20.7M-19.8,12.3L-0.8,23.3M0,22L19.1,11M17.5,11L17.5,-11M20.6,11L20.6,-11M19.1,-11L0,-22M19.1,-11L32.3,-18.7M44.7,-20L57.9,-12.3M43.1,-17.3L56.4,-9.7M57.2,-11L57.2,11M57.2,11L43.9,18.7M32.3,18.7L19.1,11M57.9,9.7L71.2,17.3M56.4,12.3L69.6,20M57.2,-11L76.2,-22M76.2,-22L89.5,-14.3M95.3,-5.2L95.3,11M95.3,11L82,18.7M-19.1,-11L-32.9,-19M-19.1,11L-32.9,19M38.1,27.8L38.1,44M38.1,44L49.1,63.1M51.9,62.3L51.9,63.8M54.6,62L54.6,64.1M57.4,61.7L57.4,64.5M60.2,61.3L60.2,64.8M62.9,61L62.9,65.1M65.7,60.7L65.7,65.5M49.1,63.1L38.1,82.1M38.1,82.1L49.1,101.2M51.9,100.4L51.9,101.9M54.6,100.1L54.6,102.2M57.4,99.8L57.4,102.6M60.2,99.4L60.2,102.9M62.9,99.1L62.9,103.2M65.7,98.8L65.7,103.6M49.1,101.2L38.1,120.2M38.1,120.2L45.8,133.5M54.5,139.3L68.7,139.3M82.3,139.3L95.1,139.3M140.4,154.2L170.1,139M181,139L210.8,154.2M194.9,173.1L194.9,182.3M156.2,173.1L156.2,182.3M140.4,154.2L140.4,145.1M108.7,139.3L127.7,139.3M216.6,135L228.6,126.3M227.1,126.8L220.3,105.9M230,125.8L223.2,104.9M221.8,105.4L205.6,105.4M199.3,111.7L194.4,126.8M196.4,110.7L191.5,125.8M193,126.3L205,135M221.8,105.4L236.5,89.1M236.8,87.5L252.5,90.9M236.2,90.6L251.9,93.9M259.9,99.4L264.8,114.6M265.9,115.6L256.4,126.1M263.6,113.5L254.1,124.1M244.3,129.7L228.6,126.3M236.5,89.1L231.6,73.9M210.8,154.2L210.8,145.1M74.7,-22L74.7,-38.2M77.8,-22L77.8,-38.2M96,9.7L109.7,17.5M94.5,12.3L108.1,20.2"/><path class="bd bb" d="M194.9,173.1L156.2,173.1"/><path class="wg" d="M38.1,82.1L21.5,84L21.5,80.2z"/><path class="wg" d="M210.8,154.2L196.4,174.4L193.5,171.9z"/><path class="wg" d="M140.4,154.2L157.7,171.9L154.7,174.4z"/><text class="at hl" x="34" y="-18.4">N</text><text class="at" x="34" y="25.6">N</text><text class="at hl" x="72.1" y="25.6">N</text><text class="at" x="91.2" y="-7.4">NH</text><text class="at" x="-34.6" y="-18.4" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="-34.6" y="25.6" text-anchor="end">H<tspan class="ix" dy="2.6">3</tspan><tspan dy="-2.6">C</tspan></text><text class="at" x="67.4" y="66.7">OH</text><text class="at" x="19.8" y="85.7" text-anchor="end">HO</text><text class="at" x="67.4" y="104.8">OH</text><text class="at" x="45.4" y="142.9">O</text><circle class="pc" cx="75.5" cy="139.3" r="6.2"/><text class="at pt" x="75.5" y="142.6" text-anchor="middle">P</text><circle class="pc" cx="101.9" cy="139.3" r="6.2"/><text class="at pt" x="101.9" y="142.6" text-anchor="middle">P</text><text class="at" x="171.8" y="139.8">O</text><text class="at" x="191.2" y="191.7">OH</text><text class="at" x="159.9" y="191.7" text-anchor="end">HO</text><text class="at" x="129.4" y="142.9">OCH<tspan class="ix" dy="2.6">2</tspan></text><text class="at" x="206.7" y="142.9">N</text><text class="at" x="195.7" y="109">N</text><text class="at" x="246" y="134.5">N</text><text class="at" x="253.9" y="97.2">N</text><text class="at" x="225.6" y="71.7">NH<tspan class="ix" dy="2.6">2</tspan></text><text class="at" x="72.5" y="-40.4">O</text><text class="at" x="110.6" y="25.6">O</text></g></g>
+<text class="rk-n" x="380" y="48"><tspan class="b">izoaloxazínový kruh</tspan> – pracovná časť; vodíky</text>
+<text class="rk-n" x="380" y="61">prijímajú dva modré dusíky</text>
+<text class="rk-n" x="380" y="96"><tspan class="b">+ ribitol</tspan> (otvorený päťuhlíkový alkohol)</text>
+<text class="rk-n" x="380" y="109">= riboflavín, vitamín B₂</text>
+<text class="rk-n" x="380" y="134"><tspan class="b">+ jeden fosfát</tspan> = FMN (koenzým komplexu I)</text>
+<text class="rk-n" x="380" y="164"><tspan class="b">+ AMP</tspan> (druhý fosfát a adenozín) = FAD</text>
+<text class="rk-n" x="380" y="204">Adenozín je rukoväť, tak ako v NAD⁺ a v koenzýme A.</text>
+<text class="rk-n" x="380" y="217">Na rozdiel od NAD⁺ flavín z enzýmu neodchádza –</text>
+<text class="rk-n" x="380" y="230">enzýmy s FAD alebo FMN sa volajú flavoproteíny.</text>
+</g>
+</svg>

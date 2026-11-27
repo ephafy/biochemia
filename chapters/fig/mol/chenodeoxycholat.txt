@@ -1,0 +1,66 @@
+nazov: chenodeoxycholát
+skratka: kyselina chenodeoxycholová
+sumarny: C24H39O4-
+smiles: C[C@H](CCC(=O)[O-])[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+zdroj: PubChem CID 10133 (Chenodeoxycholic Acid, C24H40O4) · overené 2026-11-13
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 2.459 1.075
+a C2 . 2.461 0.074
+a C3 . 3.328 -0.424
+a C4 . 4.193 0.078
+a C5 . 5.060 -0.420
+a O1 O 5.063 -1.420
+a O2 O^- 5.925 0.082
+a C6 . 1.596 -0.427
+a C7 . 1.494 -1.422
+a C8 . 0.516 -1.632
+a C9 . 0.014 -0.767
+a C10 . 0.682 -0.023
+a C11 . 0.370 0.928
+a C12 . -0.608 1.133
+a C13 . -1.276 0.389
+a C14 . -0.964 -0.562
+a C15 . -1.632 -1.306
+a C16 . -2.611 -1.101
+a C17 . -2.922 -0.150
+a C18 . -2.254 0.594
+a C19 . -2.565 1.545
+a C20 . -3.544 1.750
+a C21 . -4.211 1.006
+a C22 . -3.900 0.055
+a O3 HO -5.190 1.211 <
+a C23 CH_3 -1.587 1.339
+a O4 OH -1.321 -2.257
+a C24 CH_3 1.423 0.648
+b C2 C1 w
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 O1 2
+b C5 O2
+b C2 C6
+b C6 C7 h
+b C7 C8
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12
+b C13 C12 h
+b C13 C14
+b C14 C15 w
+b C15 C16
+b C17 C16 w
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 C21
+b C21 C22
+b C21 O3 w
+b C18 C23 h
+b C15 O4 w
+b C10 C24 h
+b C10 C6
+b C14 C9
+b C18 C13
+b C22 C17

@@ -1,0 +1,74 @@
+nazov: leukotrién D₄
+skratka: LTD₄
+sumarny: C25H39N2O6S-
+smiles: CCCCC/C=C\C\C=C/C=C/C=C/[C@@H](SC[C@H]([NH3+])C(=O)NCC(=O)[O-])[C@@H](O)CCCC(=O)[O-]
+zdroj: PubChem CID 5280878 (Leukotriene D4, C25H40N2O6S) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -3.429 4.399 <
+a C2 . -2.565 4.902
+a C3 . -1.697 4.405
+a C4 . -0.833 4.909
+a C5 . 0.035 4.412
+a C6 . 0.899 4.915
+a C7 . 1.767 4.418
+a C8 . 1.771 3.418
+a C9 . 2.638 2.921
+a C10 . 2.642 1.921
+a C11 . 1.778 1.418
+a C12 . 1.781 0.418
+a C13 . 0.917 -0.085
+a C14 . 0.921 -1.085
+a C15 . 0.057 -1.588
+a C16 . -0.811 -1.091
+a C17 . -0.815 -0.091
+a C18 . -1.682 0.406
+a C19 . -1.686 1.406
+a C20 . -2.554 1.903
+a O1 O -3.418 1.400
+a O2 O^- -2.557 2.903
+a O3 HO -1.675 -1.594 <
+a S1 S 0.060 -2.588
+a C21 . -0.804 -3.091
+a C22 . -0.800 -4.090
+a C23 . 0.067 -4.588
+a O4 O 0.071 -5.588
+a N1 NH 0.933 -4.085
+a C24 . 1.798 -4.581
+a C25 . 2.663 -4.078
+a O5 O 2.660 -3.079
+a O6 O^- 3.531 -4.575
+a N2 ^+H_3N -1.665 -4.595 <
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12 2l
+b C12 C13
+b C13 C14 2l
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2
+b C16 O3 h
+b C15 S1 h
+b S1 C21
+b C21 C22
+b C22 C23
+b C23 O4 2
+b C23 N1
+b N1 C24
+b C24 C25
+b C25 O5 2
+b C25 O6
+b C22 N2 h

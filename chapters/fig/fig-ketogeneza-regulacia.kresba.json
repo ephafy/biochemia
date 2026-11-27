@@ -1,0 +1,23 @@
+{
+  "titul": "Tri brány ketogenézy. Prvá je v tukovom tkanive: pri nízkom pomere inzulín/glukagón a pri adrenalíne beží lipolýza a do krvi idú voľné mastné kyseliny na albumíne. Druhá je vstup mastných kyselín do mitochondrie hepatocytu: malonyl-CoA klesne a karnitínpalmitoyltransferáza I sa otvorí, takže mastné kyseliny sa namiesto esterifikácie a výdaja vo VLDL pália β-oxidáciou. Tretia je rozdelenie acetyl-CoA: oxalacetát odchádza do glukoneogenézy a NADH ho posúva na malát, citrátový cyklus acetyl-CoA nestíha a ten ide cez HMG-CoA-syntázu na ketolátky.",
+  "sirka": 720,
+  "nadpis": "TRI BRÁNY: KOĽKO MK PRÍDE, KOĽKO VSTÚPI, KAM IDE ACETYL-COA",
+  "rady": [
+    { "uzly": [ { "id": "tuk", "nazov": "BRÁNA 1 · TUKOVÉ TKANIVO", "text": ["↓ inzulín, ↑ glukagón, adrenalín → lipolýza", "(ATGL → HSL → MGL; 9.3.2)"], "trieda": "bx-c", "odkaz": "09_tag_fosfolipidy_glykolipidy#sub-9-3-2" } ], "plne": false },
+    { "uzly": [ { "id": "krv", "nazov": "KRV", "text": ["voľné MK na albumíne; pečeň ich vychytá ≈ 30 %"] } ], "plne": false },
+    [ { "id": "ester", "nazov": "PO JEDLE: ESTERIFIKÁCIA", "text": ["veľa malonyl-CoA → CPT I zatvorená", "MK → TAG → VLDL (11.3)"] },
+      { "id": "cpt", "nazov": "BRÁNA 2 · VSTUP DO MITOCHONDRIE", "text": ["↓ malonyl-CoA → CPT I otvorená", "→ β-oxidácia (8.4)"], "trieda": "bx-c", "odkaz": "08_lipidy_mastne_kyseliny#sec-8-4" } ],
+    { "uzly": [ { "id": "acoa", "nazov": "BRÁNA 3 · ACETYL-COA", "text": ["veľa NADH a ATP z β-oxidácie"], "trieda": "bx-c" } ], "plne": false },
+    [ { "id": "tca", "nazov": "CITRÁTOVÝ CYKLUS", "text": ["oxalacetát odchádza do glukoneogenézy", "(NADH ho posúva na malát)"] },
+      { "id": "keto", "nazov": "KETOGENÉZA", "text": ["HMG-CoA-syntáza (↑ prepis pri hladovaní)", "→ acetoacetát, 3-hydroxybutyrát"], "trieda": "bx-m", "odkaz": "#sub-11-8-2" } ]
+  ],
+  "sipky": [
+    { "od": "tuk", "do": "krv" },
+    { "od": "krv", "do": "ester", "popis": "po jedle" },
+    { "od": "krv", "do": "cpt", "popis": "hladovanie" },
+    { "od": "cpt", "do": "acoa" },
+    { "od": "acoa", "do": "tca", "popis": "len časť" },
+    { "od": "acoa", "do": "keto", "popis": "nadbytok" }
+  ],
+  "pata": "inzulín všetky tri brány zatvára: brzdí lipolýzu, zvyšuje malonyl-CoA a ketogenézu tlmí"
+}

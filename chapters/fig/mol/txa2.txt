@@ -1,0 +1,58 @@
+nazov: tromboxán A₂
+skratka: TXA₂
+sumarny: C20H31O5-
+smiles: CCCCC[C@H](O)/C=C/[C@H]1O[C@H]2C[C@H](O2)[C@@H]1C/C=C\CCCC(=O)[O-]
+zdroj: PubChem CID 5280497 (Thromboxane A2, C20H32O5) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -6.031 1.535 <
+a C2 . -5.166 1.036
+a C3 . -4.302 1.536
+a C4 . -3.438 1.037
+a C5 . -2.576 1.537
+a C6 . -1.713 1.040
+a C7 . -0.855 1.538
+a C8 . 0.003 1.040
+a C9 . 0.860 1.539
+a C10 . 1.628 1.117
+a C11 . 2.521 1.603
+a C12 . 1.511 1.873
+a C13 . 1.746 2.916
+a O1 O 2.756 2.627
+a O2 O 0.870 2.386
+a C14 . 1.647 0.097
+a C15 . 2.545 -0.394
+a C16 . 2.586 -1.406
+a C17 . 1.741 -1.941
+a C18 . 1.766 -2.943
+a C19 . 0.903 -3.454
+a C20 . 0.903 -4.453
+a O3 O 1.767 -4.953
+a O4 ^-O 0.036 -4.952 <
+a O5 OH -1.710 0.041
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2r
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12 h
+b C13 C12 h
+b C13 O1
+b C13 O2
+b C10 C14 w
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O3 2
+b C20 O4
+b C6 O5 h
+b O2 C9
+b O1 C11

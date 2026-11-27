@@ -1,0 +1,9 @@
+# Obrázky k heslám glosára, ktoré nie sú v hesle samom (tools/build.js → assets/glossary/96-obrazky.js).
+# Riadok: id → súbor | popis – čo na obrázku hľadať. Súbor musí mať riadok v ZDROJE-OBRAZKOV.md (autor, licencia, odkaz).
+# ── kap. 10 (13. 11. 2026) ─────────────────────────────
+penova-bunka → foam-cell-cholesterolosis.jpg | Penové bunky v sliznici žlčníka pri cholesterolóze (H&E): makrofágy s bledou, jemne spenenou cytoplazmou plnou lipidových kvapiek; šípky ukazujú jednu z nich.
+slos → fig-skvalen-cholesterol.svg | Koniec syntézy cholesterolu: posledný krok robí 7-dehydrocholesterolreduktáza – pri SLOS chýba a hromadí sa 7-dehydrocholesterol.
+# ── kap. 12 (22. 11. 2026) ─────────────────────────────
+cytochrom-b5 → fig-desaturacia.svg | Desaturácia v membráne ER: elektróny idú z NADH cez reduktázu s FAD a cytochróm b₅ na železo desaturázy.
+cys-lt → fig-lox-draha.svg | Lipoxygenázová dráha: z LTA₄ pripojením glutatiónu vzniká LTC₄, odštiepením glutamátu LTD₄ a glycínu LTE₄.
+cytochrom-p450 → fig-arachidonat-osudy.svg | Jedna z troch enzýmových ciest arachidonátu: cytochróm P450 tvorí epoxidy a hydroxykyseliny.

@@ -1,0 +1,58 @@
+nazov: prostacyklín
+skratka: PGI₂
+sumarny: C20H31O5-
+smiles: CCCCC[C@H](O)/C=C/[C@@H]1[C@H]2C/C(=C/CCCC(=O)[O-])O[C@H]2C[C@H]1O
+zdroj: PubChem CID 5282411 (Prostacyclin, C20H32O5) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -7.478 0.671 <
+a C2 . -6.611 0.173
+a C3 . -5.746 0.675
+a C4 . -4.879 0.177
+a C5 . -4.014 0.678
+a C6 . -3.147 0.180
+a C7 . -2.282 0.682
+a C8 . -1.415 0.184
+a C9 . -0.550 0.686
+a C10 . -0.448 1.681
+a C11 . 0.530 1.891
+a C12 . 1.032 1.026
+a C13 . 0.364 0.282
+a C14 . 0.866 -0.583
+a C15 . 1.844 -0.373
+a C16 . 2.589 -1.041
+a C17 . 3.539 -0.730
+a C18 . 4.284 -1.397
+a C19 . 5.234 -1.086
+a C20 . 5.978 -1.753
+a O1 O 5.773 -2.732
+a O2 O^- 6.929 -1.442
+a O3 O 1.946 0.622
+a O4 HO -1.192 2.348 <
+a O5 OH -3.145 -0.820
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2l
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C12 C11 w
+b C12 C13
+b C13 C14 w
+b C14 C15
+b C15 C16 2r
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2
+b C15 O3
+b C10 O4 w
+b C6 O5 h
+b C13 C9
+b O3 C12

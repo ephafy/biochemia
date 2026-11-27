@@ -1,0 +1,65 @@
+nazov: skvalén
+sumarny: C30H50
+smiles: CC(C)=CCC/C(C)=C/CC/C(C)=C/CC/C=C(\C)CC/C=C(\C)CCC=C(C)C
+zdroj: PubChem CID 638072 (Squalene, C30H50) · overené 2026-11-13
+projekcia: skeletálny vzorec (30 C), šesť izoprénových jednotiek, dvojité väzby E · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 9.092 1.257
+a C2 . 9.093 0.257
+a C3 . 8.227 -0.243
+a C4 . 7.361 0.256
+a C5 . 6.495 -0.245
+a C6 . 5.629 0.254
+a C7 . 4.763 -0.246
+a C8 . 3.897 0.253
+a C9 . 3.031 -0.248
+a C10 . 2.165 0.252
+a C11 . 1.299 -0.249
+a C12 . 0.433 0.250
+a C13 . -0.433 -0.250
+a C14 . -1.299 0.249
+a C15 . -2.165 -0.252
+a C16 . -3.031 0.248
+a C17 . -3.897 -0.253
+a C18 . -4.763 0.246
+a C19 . -5.629 -0.254
+a C20 . -6.495 0.245
+a C21 . -7.361 -0.256
+a C22 . -8.227 0.243
+a C23 . -9.093 -0.257
+a C24 CH_3 -9.092 -1.257
+a C25 H_3C -9.959 0.242 <
+a C26 CH_3 -5.628 -1.254
+a C27 CH_3 -2.164 -1.252
+a C28 CH_3 2.164 1.252
+a C29 CH_3 5.628 1.254
+a C30 CH_3 9.959 -0.242
+b C1 C2
+b C2 C3 2l
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10
+b C10 C11 2l
+b C11 C12
+b C12 C13
+b C13 C14
+b C14 C15 2r
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19 2r
+b C19 C20
+b C20 C21
+b C21 C22
+b C22 C23 2r
+b C23 C24
+b C23 C25
+b C19 C26
+b C15 C27
+b C10 C28
+b C6 C29
+b C2 C30

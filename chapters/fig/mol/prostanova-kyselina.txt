@@ -1,0 +1,50 @@
+nazov: kyselina prostánová
+sumarny: C20H37O2-
+smiles: CCCCCCCC[C@H]1CCC[C@@H]1CCCCCCC(=O)[O-]
+zdroj: PubChem CID 439642 (Prostanoic acid, C20H38O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -7.062 1.546 <
+a C2 . -6.197 1.044
+a C3 . -5.330 1.541
+a C4 . -4.465 1.038
+a C5 . -3.598 1.536
+a C6 . -2.733 1.033
+a C7 . -1.866 1.531
+a C8 . -1.001 1.028
+a C9 . -0.133 1.526
+a C10 . -0.027 2.520
+a C11 . 0.953 2.725
+a C12 . 1.449 1.857
+a C13 . 0.778 1.115
+a C14 . 0.983 0.137
+a C15 . 1.933 -0.175
+a C16 . 2.138 -1.153
+a C17 . 3.088 -1.465
+a C18 . 3.293 -2.444
+a C19 . 4.244 -2.756
+a C20 . 4.449 -3.735
+a O1 O 3.703 -4.402
+a O2 O^- 5.399 -4.047
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12
+b C12 C13
+b C13 C14 w
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2
+b C13 C9

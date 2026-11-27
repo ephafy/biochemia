@@ -1,0 +1,35 @@
+nazov: 5-difosfomevalonát
+sumarny: C6H10O10P2-4
+smiles: C[C@@](O)(CCOP(=O)([O-])OP(=O)([O-])[O-])CC(=O)[O-]
+zdroj: PubChem CID 165275 (5-Diphosphomevalonic acid, C6H13O10P2-) · overené 2026-11-13
+projekcia: skeletálny vzorec, (R)-forma ako mevalonát; koncový fosfát ako P v krúžku · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -2.417 -0.686 <
+a C2 . -1.917 0.172
+a C3 . -1.058 0.663
+a C4 . -0.160 0.180
+a O1 O 0.642 0.762
+a P1 P 1.624 0.473
+a O2 O 1.417 -0.515
+a O3 O^- 1.819 1.442
+a O4 O 2.651 0.353
+a P2 (P) 3.197 -0.501
+a C5 . -2.786 0.674
+a C6 . -3.644 0.165
+a O5 O -3.626 -0.832
+a O6 ^-O -4.519 0.650 <
+a O7 OH -1.422 -0.687
+b C2 C1 w
+b C2 C3
+b C3 C4
+b C4 O1
+b O1 P1
+b P1 O2 2
+b P1 O3
+b P1 O4
+b O4 P2
+b C2 C5
+b C5 C6
+b C6 O5 2
+b C6 O6
+b C2 O7

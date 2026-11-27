@@ -1,0 +1,22 @@
+nazov: acetoacetyl-CoA
+sumarny: C25H40N7O18P3S
+smiles: CC(=O)CC(=O)S[Xe]
+zdroj: PubChem CID 92153 (acetoacetyl-CoA, C25H40N7O18P3S) · overené 2026-11-13
+projekcia: skeletálny vzorec; tioesterová väzba C–S, koenzým A skrátene ako CoA · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a C1 CH_3 2.057 0.561
+a C2 . 1.191 0.062
+a O1 O 1.190 -0.938
+a C3 . 0.325 0.562
+a C4 . -0.541 0.063
+a O2 O -0.542 -0.937
+a S1 S -1.407 0.564
+a Xe1 CoA -2.749 -0.211
+b C1 C2
+b C2 O1 2
+b C2 C3
+b C3 C4
+b C4 O2 2
+b C4 S1
+b S1 Xe1

@@ -1,0 +1,73 @@
+nazov: glykochenodeoxycholát
+sumarny: C26H42NO5-
+smiles: C[C@H](CCC(=O)NCC(=O)[O-])[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+zdroj: PubChem CID 12544 (Glycochenodeoxycholic Acid, C26H43NO5) · overené 2026-11-13
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 1.501 1.064
+a C2 . 1.504 0.064
+a C3 . 2.371 -0.434
+a C4 . 3.236 0.068
+a C5 . 4.103 -0.430
+a O1 O 4.105 -1.430
+a N1 NH 4.968 0.072
+a C6 . 5.835 -0.426
+a C7 . 6.700 0.075
+a O2 O 6.698 1.075
+a O3 O^- 7.567 -0.423
+a C8 . 0.639 -0.438
+a C9 . 0.536 -1.433
+a C10 . -0.441 -1.643
+a C11 . -0.943 -0.778
+a C12 . -0.276 -0.033
+a C13 . -0.587 0.917
+a C14 . -1.565 1.123
+a C15 . -2.233 0.378
+a C16 . -1.921 -0.572
+a C17 . -2.589 -1.317
+a C18 . -3.568 -1.111
+a C19 . -3.879 -0.161
+a C20 . -3.211 0.584
+a C21 . -3.522 1.534
+a C22 . -4.501 1.740
+a C23 . -5.169 0.995
+a C24 . -4.857 0.045
+a O4 HO -6.147 1.201 <
+a C25 CH_3 -2.544 1.328
+a O5 OH -2.278 -2.267
+a C26 CH_3 0.466 0.637
+b C2 C1 w
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 O1 2
+b C5 N1
+b N1 C6
+b C6 C7
+b C7 O2 2
+b C7 O3
+b C2 C8
+b C8 C9 h
+b C9 C10
+b C11 C10 h
+b C11 C12
+b C12 C13
+b C13 C14
+b C15 C14 h
+b C15 C16
+b C16 C17 w
+b C17 C18
+b C19 C18 w
+b C19 C20
+b C20 C21
+b C21 C22
+b C22 C23
+b C23 C24
+b C23 O4 w
+b C20 C25 h
+b C17 O5 w
+b C12 C26 h
+b C12 C8
+b C16 C11
+b C20 C15
+b C24 C19

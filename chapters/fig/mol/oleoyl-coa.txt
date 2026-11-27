@@ -1,0 +1,49 @@
+nazov: oleoyl-CoA
+skratka: 18:1 cis-Δ9
+sumarny: C18H33OS-CoA
+smiles: CCCCCCCC/C=C\CCCCCCCC(=O)S[Xe]
+zdroj: PubChem CID 445639 (Oleic Acid, C18H34O2) · overené 2026-11-22
+projekcia: skeletálny vzorec; acyl kyseliny olejovej, tioesterová väzba, koenzým A skrátene ako CoA · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a C1 CH_3 5.901 4.876
+a C2 . 5.035 4.377
+a C3 . 5.034 3.377
+a C4 . 4.167 2.878
+a C5 . 4.167 1.878
+a C6 . 3.300 1.378
+a C7 . 3.299 0.378
+a C8 . 2.433 -0.121
+a C9 . 2.432 -1.121
+a C10 . 1.566 -1.620
+a C11 . 0.700 -1.120
+a C12 . -0.166 -1.619
+a C13 . -1.032 -1.118
+a C14 . -1.898 -1.617
+a C15 . -2.764 -1.117
+a C16 . -3.630 -1.616
+a C17 . -4.496 -1.115
+a C18 . -5.362 -1.615
+a O1 O -5.363 -2.615
+a S1 S -6.228 -1.114
+a Xe1 CoA -7.458 -1.823 <
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12
+b C12 C13
+b C13 C14
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 O1 2
+b C18 S1
+b S1 Xe1

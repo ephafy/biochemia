@@ -1,0 +1,71 @@
+nazov: lanosterol
+sumarny: C30H50O
+smiles: CC(C)=CCC[C@@H](C)[C@H]1CC[C@@]2(C)C3=C(CC[C@]12C)[C@@]1(C)CC[C@H](O)C(C)(C)[C@@H]1CC3
+zdroj: PubChem CID 246983 (Lanosterol, C30H50O) · overené 2026-11-13
+projekcia: skeletálny vzorec (30 C) – prvý sterol dráhy; metyly na C4 (dva) a C14, dvojitá väzba C8–C9 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 2.472 1.019
+a C2 . 2.474 0.019
+a C3 . 3.342 -0.479
+a C4 . 4.207 0.022
+a C5 . 5.074 -0.476
+a C6 . 5.939 0.026
+a C7 CH_3 5.936 1.026
+a C8 CH_3 6.806 -0.472
+a C9 . 1.610 -0.483
+a C10 . 1.507 -1.478
+a C11 . 0.530 -1.688
+a C12 . 0.028 -0.823
+a C13 . 0.695 -0.079
+a C14 . 0.384 0.872
+a C15 . -0.595 1.077
+a C16 . -1.262 0.333
+a C17 . -0.951 -0.618
+a C18 . -1.618 -1.362
+a C19 . -2.597 -1.156
+a C20 . -2.908 -0.206
+a C21 . -2.241 0.539
+a C22 . -2.552 1.489
+a C23 . -3.530 1.695
+a C24 . -4.198 0.950
+a C25 . -3.887 -0.000
+a C26 H_3C -4.877 -0.142 <
+a C27 CH_3 -3.919 -1.000
+a O1 HO -5.176 1.156 <
+a C28 CH_3 -1.573 1.283
+a C29 CH_3 1.437 0.592
+a C30 H_3C -0.558 -1.634 <
+b C2 C1 w
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6 2r
+b C6 C7
+b C6 C8
+b C2 C9
+b C9 C10 h
+b C10 C11
+b C11 C12
+b C12 C13
+b C13 C14
+b C14 C15
+b C15 C16
+b C16 C17 2r
+b C17 C18
+b C18 C19
+b C20 C19 h
+b C20 C21
+b C21 C22
+b C22 C23
+b C23 C24
+b C24 C25
+b C25 C26
+b C25 C27
+b C24 O1 h
+b C21 C28 h
+b C13 C29 h
+b C12 C30 w
+b C13 C9
+b C17 C12
+b C21 C16
+b C25 C20

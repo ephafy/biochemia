@@ -1,0 +1,72 @@
+nazov: ester cholesterolu
+sumarny: C45H76O2
+smiles: CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](OC(=O)[Xe])CC[C@]4(C)[C@H]3CC[C@]12C
+zdroj: PubChem CID 5287939 (Cholesteryl Linoleate, C45H76O2) · overené 2026-11-13
+projekcia: skeletálny vzorec; R = reťazec MK viazaný esterom na OH na C3 (vzor: cholesteryllinoleát) · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a Xe1 R -6.537 0.511
+a C1 . -5.558 0.306
+a O1 O -5.247 -0.645
+a O2 O -4.891 1.050
+a C2 . -3.912 0.845
+a C3 . -3.245 1.589
+a C4 . -2.266 1.383
+a C5 . -1.955 0.433
+a C6 . -0.977 0.227
+a C7 . -0.309 0.972
+a C8 . 0.669 0.766
+a C9 . 0.981 -0.184
+a C10 . 0.313 -0.929
+a C11 . -0.665 -0.723
+a C12 . -1.333 -1.468
+a C13 . -2.311 -1.262
+a C14 . -2.623 -0.312
+a C15 . -3.601 -0.106
+a C16 . 0.815 -1.794
+a C17 . 1.793 -1.583
+a C18 . 1.895 -0.589
+a C19 . 2.760 -0.087
+a C20 CH_3 2.758 0.913
+a C21 . 3.627 -0.585
+a C22 . 4.492 -0.083
+a C23 . 5.359 -0.581
+a C24 . 6.224 -0.079
+a C25 CH_3 7.091 -0.577
+a C26 CH_3 6.222 0.921
+a C27 CH_3 1.722 0.487
+a C28 CH_3 -1.288 1.178
+b Xe1 C1
+b C1 O1 2
+b C1 O2
+b C2 O2 h
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 h
+b C7 C8
+b C8 C9
+b C9 C10
+b C10 C11
+b C11 C12 w
+b C12 C13
+b C13 C14 2l
+b C14 C15
+b C10 C16 h
+b C16 C17
+b C18 C17 h
+b C18 C19
+b C19 C20 w
+b C19 C21
+b C21 C22
+b C22 C23
+b C23 C24
+b C24 C25
+b C24 C26
+b C9 C27 h
+b C5 C28 h
+b C15 C2
+b C14 C5
+b C11 C6
+b C18 C9

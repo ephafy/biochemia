@@ -1,0 +1,57 @@
+nazov: prostaglandín E₂
+skratka: PGE₂
+sumarny: C20H31O5-
+smiles: CCCCC[C@H](O)/C=C/[C@H]1[C@H](O)CC(=O)[C@@H]1C/C=C\CCCC(=O)[O-]
+zdroj: PubChem CID 5280360 (Prostaglandin E2, C20H32O5) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -6.345 1.475 <
+a C2 . -5.479 0.975
+a C3 . -4.613 1.474
+a C4 . -3.747 0.973
+a C5 . -2.881 1.473
+a C6 . -2.015 0.972
+a C7 . -1.148 1.471
+a C8 . -0.283 0.970
+a C9 . 0.583 1.469
+a C10 . 0.689 2.464
+a C11 . 1.667 2.672
+a C12 . 2.167 1.805
+a O1 O 3.161 1.700
+a C13 . 1.497 1.063
+a C14 . 1.704 0.084
+a C15 . 2.655 -0.226
+a C16 . 2.862 -1.204
+a C17 . 2.118 -1.873
+a C18 . 2.325 -2.851
+a C19 . 1.581 -3.519
+a C20 . 1.788 -4.498
+a O2 O 2.739 -4.808
+a O3 ^-O 1.044 -5.166 <
+a O4 HO -0.054 3.134 <
+a O5 OH -2.016 -0.028
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2l
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12
+b C12 O1 2
+b C12 C13
+b C13 C14 w
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O2 2
+b C20 O3
+b C10 O4 w
+b C6 O5 h
+b C13 C9

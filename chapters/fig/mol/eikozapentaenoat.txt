@@ -1,0 +1,50 @@
+nazov: eikozapentaenoát
+skratka: EPA, 20:5 ω-3
+sumarny: C20H29O2-
+smiles: CC/C=C\C/C=C\C/C=C\C/C=C\C/C=C\CCCC(=O)[O-]
+zdroj: PubChem CID 446284 (Icosapent, C20H30O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -0.240 2.136 <
+a C2 . 0.627 1.638
+a C3 . 1.492 2.139
+a C4 . 2.359 1.641
+a C5 . 2.361 0.641
+a C6 . 3.228 0.143
+a C7 . 3.230 -0.857
+a C8 . 2.365 -1.359
+a C9 . 2.367 -2.359
+a C10 . 1.502 -2.861
+a C11 . 0.635 -2.362
+a C12 . -0.230 -2.864
+a C13 . -1.097 -2.366
+a C14 . -1.099 -1.366
+a C15 . -1.966 -0.868
+a C16 . -1.968 0.132
+a C17 . -1.103 0.634
+a C18 . -1.105 1.634
+a C19 . -1.972 2.132
+a C20 . -2.837 1.631
+a O1 O -2.835 0.631
+a O2 ^-O -3.704 2.129 <
+b C1 C2
+b C2 C3
+b C3 C4 2l
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12
+b C12 C13 2l
+b C13 C14
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2

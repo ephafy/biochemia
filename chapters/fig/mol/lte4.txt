@@ -1,0 +1,66 @@
+nazov: leukotrién E₄
+skratka: LTE₄
+sumarny: C23H36NO5S-
+smiles: CCCCC/C=C\C\C=C/C=C/C=C/[C@@H](SC[C@H]([NH3+])C(=O)[O-])[C@@H](O)CCCC(=O)[O-]
+zdroj: PubChem CID 5280879 (Leukotriene E4, C23H37NO5S) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C 2.040 4.687 <
+a C2 . 2.907 4.189
+a C3 . 2.909 3.189
+a C4 . 3.776 2.691
+a C5 . 3.778 1.691
+a C6 . 4.645 1.193
+a C7 . 4.647 0.193
+a C8 . 3.782 -0.309
+a C9 . 3.784 -1.309
+a C10 . 2.919 -1.811
+a C11 . 2.052 -1.313
+a C12 . 1.187 -1.814
+a C13 . 0.320 -1.316
+a C14 . -0.545 -1.818
+a C15 . -1.412 -1.320
+a C16 . -2.277 -1.821
+a C17 . -3.144 -1.323
+a C18 . -4.009 -1.825
+a C19 . -4.876 -1.326
+a C20 . -5.741 -1.828
+a O1 O -5.739 -2.828
+a O2 ^-O -6.608 -1.330 <
+a O3 OH -2.275 -2.821
+a S1 S -1.414 -0.320
+a C21 . -0.549 0.182
+a C22 . -0.551 1.182
+a C23 . 0.314 1.684
+a O4 O 1.181 1.186
+a O5 O^- 0.312 2.684
+a N1 ^+H_3N -1.418 1.680 <
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12 2l
+b C12 C13
+b C13 C14 2r
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2
+b C16 O3 h
+b C15 S1 w
+b S1 C21
+b C21 C22
+b C22 C23
+b C23 O4 2
+b C23 O5
+b C22 N1 w

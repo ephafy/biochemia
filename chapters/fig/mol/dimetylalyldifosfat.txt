@@ -1,0 +1,28 @@
+nazov: dimetylalyldifosfát
+skratka: DMAPP
+sumarny: C5H9O7P2-3
+smiles: CC(C)=CCOP(=O)([O-])OP(=O)([O-])[O-]
+zdroj: PubChem CID 647 (Dimethylallyl Pyrophosphate, C5H12O7P2) · overené 2026-11-13
+projekcia: skeletálny vzorec; koncový fosfát ako P v krúžku – izomér IPP s dvojitou väzbou pri difosfáte · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 -2.044 -2.250
+a C2 . -2.539 -1.395
+a C3 . -2.048 -0.536
+a C4 . -1.035 -0.485
+a O1 O -0.657 0.429
+a P1 P 0.326 0.698
+a O2 O 0.668 -0.248
+a O3 ^-O -0.016 1.622 <
+a O4 O 1.260 1.134
+a P2 (P) 2.171 0.697
+a C5 H_3C -3.539 -1.394 <
+b C1 C2
+b C2 C3 2l
+b C3 C4
+b C4 O1
+b O1 P1
+b P1 O2 2
+b P1 O3
+b P1 O4
+b O4 P2
+b C2 C5

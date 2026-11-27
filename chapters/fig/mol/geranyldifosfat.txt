@@ -1,0 +1,38 @@
+nazov: geranyldifosfát
+skratka: GPP
+sumarny: C10H17O7P2-3
+smiles: CC(C)=CCC/C(C)=C/COP(=O)([O-])OP(=O)([O-])[O-]
+zdroj: PubChem CID 445995 (Geranyl Diphosphate, C10H20O7P2) · overené 2026-11-13
+projekcia: skeletálny vzorec (10 C), dvojitá väzba E; koncový fosfát ako P v krúžku · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 -4.721 0.968
+a C2 . -4.770 -0.030
+a C3 . -3.928 -0.569
+a C4 . -3.048 -0.097
+a C5 . -2.190 -0.608
+a C6 . -1.320 -0.104
+a C7 . -0.459 -0.597
+a C8 . 0.441 -0.117
+a O1 O 1.241 -0.704
+a P1 P 2.225 -0.419
+a O2 O 2.022 0.569
+a O3 O^- 2.416 -1.389
+a O4 O 3.253 -0.303
+a P2 (P) 3.802 0.549
+a C9 CH_3 -1.324 0.886
+a C10 H_3C -5.658 -0.486 <
+b C1 C2
+b C2 C3 2r
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2r
+b C7 C8
+b C8 O1
+b O1 P1
+b P1 O2 2
+b P1 O3
+b P1 O4
+b O4 P2
+b C6 C9
+b C2 C10

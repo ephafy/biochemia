@@ -1,0 +1,46 @@
+nazov: stearidonát
+skratka: 18:4 ω-3
+sumarny: C18H27O2-
+smiles: CC/C=C\C/C=C\C/C=C\C/C=C\CCCCC(=O)[O-]
+zdroj: PubChem CID 5312508 (Stearidonic Acid, C18H28O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -2.120 -0.829 <
+a C2 . -1.253 -1.327
+a C3 . -1.251 -2.327
+a C4 . -0.384 -2.826
+a C5 . 0.481 -2.324
+a C6 . 1.348 -2.822
+a C7 . 2.213 -2.320
+a C8 . 2.211 -1.320
+a C9 . 3.076 -0.819
+a C10 . 3.074 0.181
+a C11 . 2.207 0.679
+a C12 . 2.205 1.679
+a C13 . 1.338 2.178
+a C14 . 0.473 1.676
+a C15 . -0.394 2.174
+a C16 . -1.259 1.672
+a C17 . -2.126 2.171
+a C18 . -2.991 1.669
+a O1 O -2.989 0.669
+a O2 ^-O -3.858 2.167 <
+b C1 C2
+b C2 C3
+b C3 C4 2r
+b C4 C5
+b C5 C6
+b C6 C7 2r
+b C7 C8
+b C8 C9
+b C9 C10 2r
+b C10 C11
+b C11 C12
+b C12 C13 2r
+b C13 C14
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 O1 2
+b C18 O2

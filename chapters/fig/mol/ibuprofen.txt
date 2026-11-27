@@ -1,0 +1,36 @@
+nazov: ibuprofén
+sumarny: C13H18O2
+smiles: CC(C)CC1=CC=C(C(C)C(=O)O)C=C1
+zdroj: PubChem CID 3672 (Ibuprofen, (+-)-, C13H18O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, neionizovaná forma (ako liečivo), racemát · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -3.408 1.431 <
+a C2 . -2.541 0.931
+a C3 CH_3 -2.540 -0.069
+a C4 . -1.676 1.432
+a C5 . -0.809 0.933
+a C6 . 0.057 1.433
+a C7 . 0.923 0.934
+a C8 . 0.924 -0.066
+a C9 . 0.058 -0.567
+a C10 . -0.808 -0.067
+a C11 . 1.790 -0.565
+a C12 CH_3 2.656 -0.064
+a C13 . 1.791 -1.565
+a O1 O 0.925 -2.066
+a O2 OH 2.658 -2.065
+b C1 C2
+b C2 C3
+b C2 C4
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9 2l
+b C9 C10
+b C8 C11
+b C11 C12
+b C11 C13
+b C13 O1 2
+b C13 O2
+b C10 C5 2l

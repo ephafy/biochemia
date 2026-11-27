@@ -1,0 +1,33 @@
+nazov: dec-3-enoyl-CoA
+skratka: 10:1 trans-Δ3
+sumarny: C10H17OS-CoA
+smiles: CCCCCC/C=C/CC(=O)S[Xe]
+zdroj: PubChem CID 5280450 (Linoleic Acid, C18H32O2) · overené 2026-11-22
+projekcia: skeletálny vzorec; produkt 2,4-dienoyl-CoA-reduktázy, koenzým A skrátene ako CoA · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a C1 H_3C -4.997 0.342 <
+a C2 . -4.130 -0.157
+a C3 . -3.265 0.344
+a C4 . -2.398 -0.156
+a C5 . -1.533 0.345
+a C6 . -0.666 -0.154
+a C7 . 0.200 0.346
+a C8 . 1.066 -0.153
+a C9 . 1.932 0.348
+a C10 . 2.798 -0.152
+a O1 O 2.799 -1.152
+a S1 S 3.664 0.349
+a Xe1 CoA 4.894 -0.360
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2l
+b C8 C9
+b C9 C10
+b C10 O1 2
+b C10 S1
+b S1 Xe1

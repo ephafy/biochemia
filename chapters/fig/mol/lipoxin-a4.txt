@@ -1,0 +1,56 @@
+nazov: lipoxín A₄
+skratka: LXA₄
+sumarny: C20H31O5-
+smiles: CCCCC[C@H](O)/C=C/C=C\C=C\C=C\[C@@H](O)[C@@H](O)CCCC(=O)[O-]
+zdroj: PubChem CID 5280914 (Lipoxin A4, C20H32O5) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -7.514 -3.106 <
+a C2 . -6.649 -2.605
+a C3 . -5.782 -3.105
+a C4 . -4.917 -2.604
+a C5 . -4.050 -3.103
+a C6 . -3.185 -2.602
+a C7 . -2.318 -3.102
+a C8 . -1.453 -2.601
+a C9 . -0.586 -3.100
+a C10 . 0.279 -2.600
+a C11 . 0.278 -1.600
+a C12 . 1.144 -1.099
+a C13 . 1.143 -0.099
+a C14 . 2.009 0.402
+a C15 . 2.008 1.401
+a C16 . 2.874 1.902
+a C17 . 2.873 2.902
+a C18 . 3.738 3.403
+a C19 . 3.738 4.403
+a C20 . 4.603 4.904
+a O1 O 5.469 4.404
+a O2 O^- 4.602 5.904
+a O3 OH 3.740 1.403
+a O4 HO 1.142 1.901 <
+a O5 OH -3.186 -1.602
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2r
+b C8 C9
+b C9 C10 2r
+b C10 C11
+b C11 C12 2r
+b C12 C13
+b C13 C14 2r
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2
+b C16 O3 w
+b C15 O4 h
+b C6 O5 w

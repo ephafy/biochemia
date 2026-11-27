@@ -1,0 +1,54 @@
+nazov: dokozahexaenoát
+skratka: DHA, 22:6 ω-3
+sumarny: C22H31O2-
+smiles: CC/C=C\C/C=C\C/C=C\C/C=C\C/C=C\C/C=C\CCC(=O)[O-]
+zdroj: PubChem CID 445580 (Doconexent, C22H32O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 -1.987 -1.017
+a C2 . -1.985 -0.017
+a C3 . -2.850 0.485
+a C4 . -2.848 1.485
+a C5 . -1.981 1.983
+a C6 . -1.979 2.983
+a C7 . -1.112 3.481
+a C8 . -0.247 2.980
+a C9 . 0.620 3.478
+a C10 . 1.485 2.976
+a C11 . 1.483 1.976
+a C12 . 2.348 1.475
+a C13 . 2.346 0.475
+a C14 . 1.479 -0.024
+a C15 . 1.477 -1.024
+a C16 . 0.610 -1.522
+a C17 . -0.255 -1.020
+a C18 . -1.122 -1.519
+a C19 . -1.124 -2.518
+a C20 . -0.259 -3.020
+a C21 . 0.608 -2.522
+a C22 . 1.473 -3.024
+a O1 O 1.471 -4.024
+a O2 O^- 2.340 -2.525
+b C1 C2
+b C2 C3
+b C3 C4 2l
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12
+b C12 C13 2l
+b C13 C14
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19 2r
+b C19 C20
+b C20 C21
+b C21 C22
+b C22 O1 2
+b C22 O2

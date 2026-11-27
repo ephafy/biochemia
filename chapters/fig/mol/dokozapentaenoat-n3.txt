@@ -1,0 +1,54 @@
+nazov: dokozapentaenoát
+skratka: DPA, 22:5 ω-3
+sumarny: C22H33O2-
+smiles: CC/C=C\C/C=C\C/C=C\C/C=C\C/C=C\CCCCCC(=O)[O-]
+zdroj: PubChem CID 5497182 (Docosapentaenoic Acid, C22H34O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C 0.249 1.980 <
+a C2 . 1.116 1.481
+a C3 . 1.981 1.983
+a C4 . 2.848 1.485
+a C5 . 2.850 0.485
+a C6 . 3.717 -0.013
+a C7 . 3.719 -1.013
+a C8 . 2.854 -1.515
+a C9 . 2.856 -2.515
+a C10 . 1.991 -3.017
+a C11 . 1.124 -2.518
+a C12 . 0.259 -3.020
+a C13 . -0.608 -2.522
+a C14 . -0.610 -1.522
+a C15 . -1.477 -1.024
+a C16 . -1.479 -0.024
+a C17 . -0.614 0.478
+a C18 . -0.616 1.478
+a C19 . -1.483 1.976
+a C20 . -2.348 1.475
+a C21 . -3.216 1.973
+a C22 . -4.081 1.471
+a O1 O -4.079 0.471
+a O2 ^-O -4.948 1.969 <
+b C1 C2
+b C2 C3
+b C3 C4 2l
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9
+b C9 C10 2l
+b C10 C11
+b C11 C12
+b C12 C13 2l
+b C13 C14
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 C21
+b C21 C22
+b C22 O1 2
+b C22 O2

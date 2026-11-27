@@ -1,0 +1,18 @@
+# Ručné úpravy výberu kartičiek Flows (tools/karty.js). Riadok:  + id  ·  - id  ·  ! Slovo  ·  @ Názov | id  ·  ~ tvar | Názov
+# Nič z toho nepridáva text: určuje len, ktoré karty idú do jadra a ako sa volajú.
+
+# eponymá mimo predmetu (karta by učila niečo, čo nie je biochémia) – 27. 11. 2026
+! Crohnova
+! Crohnovej
+! Crohnovu
+! Duchennovou
+! Achillovej
+
+# eponymá bez vlastného hesla: názov v 1. páde (povinné – tools/karty.js inak skončí chybou)
+~ Waalsove sily | Van der Waalsove sily
+~ Hendersonova–Hasselbalchova rovnica | Hendersonova–Hasselbalchova rovnica
+~ Benedictova redukujúci | Benedictova reakcia
+~ Amadoriho prešmykom | Amadoriho prešmyk
+~ Faradayova konštanta | Faradayova konštanta
+~ Chanarinov-Dorfmanov syndróm | Chanarinov–Dorfmanov syndróm
+~ Disseho priestoru | Disseho priestor

@@ -1,0 +1,24 @@
+{
+  "titul": "Lipoxíny vznikajú spoluprácou dvoch buniek, lebo oba potrebné enzýmy má len málo buniek. Prvá cesta: 5-lipoxygenáza leukocytu vytvorí LTA4 a 12-lipoxygenáza doštičky z neho urobí lipoxín. Druhá cesta: 15-lipoxygenáza epitelu vytvorí 15-HPETE a 5-lipoxygenáza leukocytu ho dokončí. Tretia cesta: COX-2 acetylovaná aspirínom v endoteli vytvorí 15R-HPETE a 5-lipoxygenáza leukocytu z nej urobí 15-epi-lipoxín.",
+  "sirka": 720,
+  "nadpis": "LIPOXÍN: DVE BUNKY, TRI CESTY",
+  "rady": [
+    [ { "id": "a1", "nazov": "1 · LEUKOCYT", "text": ["5-LOX: arachidonát → LTA₄"], "trieda": "bx-m" },
+      { "id": "b1", "nazov": "2 · EPITEL", "text": ["15-LOX: arachidonát", "→ 15-HPETE"], "trieda": "bx-c" },
+      { "id": "c1", "nazov": "3 · ENDOTEL + ASPIRÍN", "text": ["acetylovaná COX-2", "→ 15R-HPETE"], "trieda": "bx-c" } ],
+    [ { "id": "a2", "nazov": "DOŠTIČKA", "text": ["12-LOX dokončí"], "trieda": "bx-k" },
+      { "id": "b2", "nazov": "LEUKOCYT", "text": ["5-LOX dokončí"], "trieda": "bx-m" },
+      { "id": "c2", "nazov": "LEUKOCYT", "text": ["5-LOX dokončí"], "trieda": "bx-m" } ],
+    [ { "id": "a3", "nazov": "LIPOXÍN", "text": ["LXA₄, LXB₄"] },
+      { "id": "b3", "nazov": "LIPOXÍN", "text": ["LXA₄, LXB₄"] },
+      { "id": "c3", "nazov": "15-EPI-LIPOXÍN", "text": ["„spustený aspirínom“"] } ]
+  ],
+  "sipky": [
+    { "od": "a1", "do": "a2", "popis": "LTA₄" },
+    { "od": "b1", "do": "b2" },
+    { "od": "c1", "do": "c2" },
+    { "od": "a2", "do": "a3" },
+    { "od": "b2", "do": "b3" },
+    { "od": "c2", "do": "c3" }
+  ]
+}

@@ -1,0 +1,154 @@
+<svg width="671" height="373" xmlns="http://www.w3.org/2000/svg" viewBox="8 4.5 671.2 373.4" role="img" aria-labelledby="t-hormonalna-slucka">
+<style data-standalone="1">
+svg{--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,#201e1d 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,#2d2b2b 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,#2d2b2b 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,#2d2b2b 22%,transparent);--color-accent:#2a66ab;--color-accent-2:#c23a55;--color-accent-100:#eef4fb;--color-accent-200:#dae7f6;--color-accent-300:#b7d0ec;--color-accent-400:#8bb2de;--color-accent-500:#5c91cd;--color-accent-600:#3774b9;--color-accent-700:#265c9c;--color-accent-800:#1b4372;--color-accent-900:#112a48;--color-accent-2-100:#fdf0f2;--color-accent-2-200:#f9dce1;--color-accent-2-300:#f2b9c3;--color-accent-2-400:#e88c9c;--color-accent-2-500:#d95f76;--color-accent-2-600:#c23a55;--color-accent-2-700:#9f2b43;--color-accent-2-800:#742032;--color-accent-2-900:#46131e;--site-accent:#2a66ab;--site-accent-2:#c23a55;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:#fff;stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:#fff;stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:#3a2d00}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:#fff;stroke-width:1.3}
+.rk-b path{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:#fff;stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="t-hormonalna-slucka">Regulačná slučka glykémie na príklade glykogénu v pečeni. Keď glukóza v krvi klesne, α-bunky pankreasu vydajú glukagón; ten cez cAMP a proteínkinázu A fosforyluje enzýmy. Fosforylovaná glykogénfosforyláza je aktívna, fosforylovaná glykogénsyntáza neaktívna – pečeň glykogén štiepi a glukózu vydá do krvi. Keď glukóza v krvi stúpne, β-bunky vydajú inzulín; ten cez receptor s tyrozínkinázou aktivuje fosfoproteínfosfatázu, enzýmy sa defosforylujú, syntáza sa zapne, fosforyláza vypne a pečeň glukózu ukladá.</title>
+<defs><marker id="fig-hormonalna-slucka-sip" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk" d="M0,0L8,3.5L0,7z"/></marker><marker id="fig-hormonalna-slucka-sip-akt" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-akt" d="M0,0L8,3.5L0,7z"/></marker><marker id="fig-hormonalna-slucka-sip-n" viewBox="0 0 8 7" refX="7.4" refY="3.5" markerWidth="8" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-n" d="M0,0L8,3.5L0,7z"/></marker><marker id="fig-hormonalna-slucka-sip-nv" viewBox="0 0 11 10" refX="4" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-nv" d="M0,0L11,5L0,10z"/></marker><marker id="fig-hormonalna-slucka-stop" viewBox="0 0 3 11" refX="1.5" refY="5.5" markerWidth="3" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path class="mk-inh" d="M1.5,0L1.5,11"/></marker></defs>
+<rect class="bx-c" x="303.6" y="22.8" width="92.7" height="22.5" rx="3"/><text class="lblb" x="350" y="37.8" text-anchor="middle">glukóza v krvi</text>
+<rect class="bx-k" x="51.3" y="16.5" width="121.5" height="35" rx="3"/><text class="lblb" x="112" y="31.6" text-anchor="middle">α-bunky pankreasu</text><text class="lblb" x="112" y="44.1" text-anchor="middle">glukagón</text>
+<rect class="bx-k" x="527.3" y="16.5" width="121.4" height="35" rx="3"/><text class="lblb" x="588" y="31.6" text-anchor="middle">β-bunky pankreasu</text><text class="lblb" x="588" y="44.1" text-anchor="middle">inzulín</text>
+<path class="vz" d="M299.6,34L176.7,34" marker-end="url(#fig-hormonalna-slucka-sip-n)"/><text class="sub" x="238.2" y="29" text-anchor="middle">keď klesne</text>
+<path class="vz" d="M400.4,34L523.3,34" marker-end="url(#fig-hormonalna-slucka-sip-n)"/><text class="sub" x="461.9" y="29" text-anchor="middle">keď stúpne</text>
+<rect class="bx-k" x="60.6" y="94.5" width="102.8" height="35" rx="3"/><text class="lblb" x="112" y="109.6" text-anchor="middle">cAMP →</text><text class="lblb" x="112" y="122.1" text-anchor="middle">proteínkináza A</text>
+<path class="akt" d="M112,55.5L112,90.5" marker-end="url(#fig-hormonalna-slucka-sip-akt)"/>
+<rect class="bx-k" x="71.2" y="172.5" width="81.6" height="35" rx="3"/><text class="lblb" x="112" y="187.6" text-anchor="middle">fosforylácia</text><text class="lblb" x="112" y="200.1" text-anchor="middle">enzýmov</text>
+<path class="akt" d="M112,133.5L112,168.5" marker-end="url(#fig-hormonalna-slucka-sip-akt)"/>
+<rect class="bx-k" x="508.9" y="94.5" width="158.3" height="35" rx="3"/><text class="lblb" x="588" y="109.6" text-anchor="middle">receptor (tyrozínkináza) →</text><text class="lblb" x="588" y="122.1" text-anchor="middle">fosfoproteínfosfatáza</text>
+<path class="akt" d="M588,55.5L588,90.5" marker-end="url(#fig-hormonalna-slucka-sip-akt)"/>
+<rect class="bx-k" x="540.8" y="172.5" width="94.4" height="35" rx="3"/><text class="lblb" x="588" y="187.6" text-anchor="middle">defosforylácia</text><text class="lblb" x="588" y="200.1" text-anchor="middle">enzýmov</text>
+<path class="akt" d="M588,133.5L588,168.5" marker-end="url(#fig-hormonalna-slucka-sip-akt)"/>
+
+<rect class="komp" x="150" y="238" width="400" height="104" rx="3"/>
+<text class="cap" x="158" y="252">pečeňová bunka</text>
+<rect class="bx-c" x="189.1" y="284.8" width="65.7" height="22.5" rx="3"/><text class="lblb" x="222" y="299.8" text-anchor="middle">glykogén</text>
+<rect class="bx-c" x="456.7" y="284.8" width="58.5" height="22.5" rx="3"/><text class="lblb" x="486" y="299.8" text-anchor="middle">glukóza</text>
+<path class="rx nv" d="M260.9,286L444.2,286" marker-end="url(#fig-hormonalna-slucka-sip-nv)"/><text class="enz" x="355.8" y="251.4" text-anchor="middle">glykogénfosforyláza</text><text class="t-akt" x="355.8" y="262.9" text-anchor="middle">↑ fosforylácia</text><text class="t-inh" x="355.8" y="274.4" text-anchor="middle">↓ defosforylácia</text>
+<path class="rx nv" d="M450.7,306L267.4,306" marker-end="url(#fig-hormonalna-slucka-sip-nv)"/><text class="enz" x="355.8" y="322.9" text-anchor="middle">glykogénsyntáza</text><text class="t-akt" x="355.8" y="334.4" text-anchor="middle">↑ defosforylácia</text><text class="t-inh" x="355.8" y="345.9" text-anchor="middle">↓ fosforylácia</text>
+<path class="vz" d="M112,211.5Q112,236 186,236" marker-end="url(#fig-hormonalna-slucka-sip-n)"/>
+<path class="vz" d="M588,211.5Q588,236 514,236" marker-end="url(#fig-hormonalna-slucka-sip-n)"/>
+<path class="rx" d="M496,280.8L366,49.3" marker-end="url(#fig-hormonalna-slucka-sip)" marker-start="url(#fig-hormonalna-slucka-sip)"/>
+<text class="lblb" x="272" y="126" text-anchor="middle">⟳ záporná spätná väzba</text>
+<text class="sub" x="272" y="140" text-anchor="middle">riadiaci krok: fosforylácia</text>
+<text class="sub" x="272" y="152" text-anchor="middle">a defosforylácia enzýmov</text>
+<path class="rx nv" d="M20,362L35.5,362" marker-end="url(#fig-hormonalna-slucka-sip-nv)"/><text class="sub" x="49" y="365.3">nevratný (riadiaci) krok</text><text class="enz" x="175.3" y="365.3">enzým</text><path class="akt" d="M221.3,362L243.3,362" marker-end="url(#fig-hormonalna-slucka-sip-akt)"/><text class="t-akt" x="250.3" y="365.3">↑ aktivuje</text><path class="inh" d="M313.3,362L335.3,362" marker-end="url(#fig-hormonalna-slucka-stop)"/><text class="t-inh" x="342.3" y="365.3">↓ inhibuje</text><path class="vz" d="M407.5,362L429.5,362" marker-end="url(#fig-hormonalna-slucka-sip-n)"/><text class="sub" x="436.5" y="365.3">iný vplyv, signál</text>
+</svg>

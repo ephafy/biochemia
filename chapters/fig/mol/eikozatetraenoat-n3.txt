@@ -1,0 +1,50 @@
+nazov: eikozatetraenoát (ω-3)
+skratka: 20:4 ω-3
+sumarny: C20H31O2-
+smiles: CC/C=C\C/C=C\C/C=C\C/C=C\CCCCCCC(=O)[O-]
+zdroj: PubChem CID 11722594 ((all-Z)-8,11,14,17-Eicosatetraenoic acid, C20H32O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -1.573 -1.003 <
+a C2 . -0.706 -1.501
+a C3 . -0.704 -2.501
+a C4 . 0.163 -3.000
+a C5 . 1.028 -2.498
+a C6 . 1.896 -2.996
+a C7 . 2.761 -2.495
+a C8 . 2.759 -1.495
+a C9 . 3.624 -0.993
+a C10 . 3.621 0.007
+a C11 . 2.754 0.505
+a C12 . 2.752 1.505
+a C13 . 1.885 2.004
+a C14 . 1.020 1.502
+a C15 . 0.153 2.000
+a C16 . -0.712 1.498
+a C17 . -1.579 1.997
+a C18 . -2.444 1.495
+a C19 . -3.311 1.993
+a C20 . -4.176 1.492
+a O1 O -4.174 0.492
+a O2 ^-O -5.043 1.990 <
+b C1 C2
+b C2 C3
+b C3 C4 2r
+b C4 C5
+b C5 C6
+b C6 C7 2r
+b C7 C8
+b C8 C9
+b C9 C10 2r
+b C10 C11
+b C11 C12
+b C12 C13 2r
+b C13 C14
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2

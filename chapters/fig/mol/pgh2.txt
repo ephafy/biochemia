@@ -1,0 +1,58 @@
+nazov: prostaglandín H₂
+skratka: PGH₂
+sumarny: C20H31O5-
+smiles: CCCCC[C@H](O)/C=C/[C@@H]1[C@@H](C/C=C\CCCC(=O)[O-])[C@@H]2C[C@H]1OO2
+zdroj: PubChem CID 445049 (Prostaglandin H2, C20H32O5) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -6.317 1.589 <
+a C2 . -5.472 1.059
+a C3 . -4.594 1.528
+a C4 . -3.743 1.007
+a C5 . -2.873 1.494
+a C6 . -2.013 0.995
+a C7 . -1.140 1.502
+a C8 . -0.289 0.997
+a C9 . 0.622 1.443
+a C10 . 0.915 2.400
+a C11 . 1.590 2.283
+a C12 . 2.099 1.826
+a C13 . 1.528 1.003
+a C14 . 1.741 0.010
+a C15 . 2.664 -0.348
+a C16 . 2.810 -1.352
+a C17 . 2.024 -1.991
+a C18 . 2.188 -2.985
+a C19 . 1.421 -3.631
+a C20 . 1.598 -4.618
+a O1 O 2.536 -4.956
+a O2 ^-O 0.836 -5.263 <
+a O3 O 2.533 2.723
+a O4 O 1.351 3.296
+a O5 OH -2.015 -0.010
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7
+b C7 C8 2l
+b C9 C8 h
+b C9 C10
+b C10 C11
+b C11 C12
+b C12 C13
+b C13 C14 w
+b C14 C15
+b C15 C16 2l
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2
+b C12 O3 w
+b O3 O4
+b C6 O5 h
+b C13 C9
+b C10 O4 w

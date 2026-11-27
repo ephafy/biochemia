@@ -1,0 +1,77 @@
+nazov: taurochenodeoxycholát
+sumarny: C26H44NO6S-
+smiles: C[C@H](CCC(=O)NCCS(=O)(=O)[O-])[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+zdroj: PubChem CID 387316 (Taurochenodeoxycholic Acid, C26H45NO6S) · overené 2026-11-13
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 1.005 1.147
+a C2 . 1.008 0.147
+a C3 . 1.875 -0.351
+a C4 . 2.740 0.151
+a C5 . 3.607 -0.347
+a O1 O 3.609 -1.347
+a N1 NH 4.472 0.155
+a C6 . 5.339 -0.343
+a C7 . 6.204 0.159
+a S1 S 7.071 -0.339
+a O2 O 6.573 -1.206
+a O3 O 7.569 0.528
+a O4 O^- 7.938 -0.837
+a C8 . 0.143 -0.355
+a C9 . 0.040 -1.349
+a C10 . -0.937 -1.560
+a C11 . -1.439 -0.695
+a C12 . -0.772 0.050
+a C13 . -1.083 1.000
+a C14 . -2.061 1.206
+a C15 . -2.729 0.461
+a C16 . -2.418 -0.489
+a C17 . -3.085 -1.234
+a C18 . -4.064 -1.028
+a C19 . -4.375 -0.078
+a C20 . -3.707 0.667
+a C21 . -4.019 1.617
+a C22 . -4.997 1.823
+a C23 . -5.665 1.079
+a C24 . -5.354 0.128
+a O5 HO -6.643 1.284 <
+a C25 CH_3 -3.040 1.412
+a O6 OH -2.774 -2.184
+a C26 CH_3 -0.030 0.721
+b C2 C1 w
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 O1 2
+b C5 N1
+b N1 C6
+b C6 C7
+b C7 S1
+b S1 O2 2
+b S1 O3 2
+b S1 O4
+b C2 C8
+b C8 C9 h
+b C9 C10
+b C11 C10 h
+b C11 C12
+b C12 C13
+b C13 C14
+b C15 C14 h
+b C15 C16
+b C16 C17 w
+b C17 C18
+b C19 C18 w
+b C19 C20
+b C20 C21
+b C21 C22
+b C22 C23
+b C23 C24
+b C23 O5 w
+b C20 C25 h
+b C17 O6 w
+b C12 C26 h
+b C12 C8
+b C16 C11
+b C20 C15
+b C24 C19

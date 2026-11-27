@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly: hospodárenie tela s cholesterolom. Do pečene prichádza cholesterol z potravy (cez črevo a zvyšky chylomikrónov), z vlastnej syntézy z acetyl-CoA a z periférnych tkanív v HDL. Pečeň ho rozdelí na tri cesty: zabalí ho do VLDL pre tkanivá, vylúči ho do žlče ako voľný cholesterol, alebo ho premení na žlčové kyseliny. Steroidný kruh sa v tele nerozloží – z tela odchádza len stolicou, ako neutrálne steroly a žlčové kyseliny, z ktorých sa väčšina vráti enterohepatálnym obehom.",
+  "sirka": 720,
+  "nadpis": "PRÍSUN → PEČEŇ → ODTOK",
+  "rady": [
+    [ { "id": "potrava", "nazov": "POTRAVA · 10.2", "text": ["≈ 0,3 g/deň, len živočíšne", "NPC1L1 → chylomikróny"], "odkaz": "#sec-10-2" },
+      { "id": "synteza", "nazov": "SYNTÉZA · 10.3", "text": ["z acetyl-CoA, ≈ 0,6–0,9 g/deň", "riadi HMG-CoA-reduktáza (10.4)"], "trieda": "bx-c", "odkaz": "#sec-10-3" },
+      { "id": "tkaniva", "nazov": "TKANIVÁ → HDL", "text": ["prebytok sa vracia do pečene", "(lipoproteíny: kap. 11)"] } ],
+    { "uzly": [ { "id": "pecen", "nazov": "PEČEŇ – KRIŽOVATKA · 10.5", "text": ["voľný cholesterol ⇄ estery (ACAT)", "SREBP: syntéza a LDL-receptory podľa potreby"], "trieda": "bx-m", "odkaz": "#sec-10-5" } ], "plne": false },
+    [ { "id": "vldl", "nazov": "VLDL → LDL", "text": ["membrány, steroidné hormóny,", "vitamín D (kap. 11)"] },
+      { "id": "zlc", "nazov": "ŽLČ: VOĽNÝ CHOLESTEROL", "text": ["v micelách so žlčovými", "kyselinami a lecitínom"], "odkaz": "#sec-10-8" },
+      { "id": "zk", "nazov": "ŽLČOVÉ KYSELINY · 10.7", "text": ["CYP7A1 – riadiaci krok", "> 95 % sa vráti (10.8)"], "trieda": "bx-c", "odkaz": "#sec-10-7" } ],
+    { "uzly": [ { "id": "stolica", "nazov": "STOLICA – JEDINÝ ODTOK", "text": ["neutrálne steroly (koprostanol)", "žlčové kyseliny ≈ 0,5 g/deň"] } ], "plne": false }
+  ],
+  "sipky": [
+    { "od": "potrava", "do": "pecen" }, { "od": "synteza", "do": "pecen" }, { "od": "tkaniva", "do": "pecen" },
+    { "od": "pecen", "do": "vldl" }, { "od": "pecen", "do": "zlc" }, { "od": "pecen", "do": "zk" },
+    { "od": "zlc", "do": "stolica" }, { "od": "zk", "do": "stolica" }
+  ],
+  "pata": "steroidný kruh človek nevie rozložiť na CO₂ a vodu – cholesterol odchádza z tela celý"
+}

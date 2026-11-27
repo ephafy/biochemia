@@ -1,0 +1,28 @@
+nazov: izopentenyldifosfát
+skratka: IPP
+sumarny: C5H9O7P2-3
+smiles: C=C(C)CCOP(=O)([O-])OP(=O)([O-])[O-]
+zdroj: PubChem CID 1195 (Isopentenyl diphosphate, C5H12O7P2) · overené 2026-11-13
+projekcia: skeletálny vzorec; koncový fosfát ako P v krúžku – aktívna izoprénová jednotka (5 C) · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 CH_3 2.379 -2.968
+a C2 . 1.510 -2.472
+a C3 H_2C 0.656 -2.968 <
+a C4 . 1.511 -1.483
+a C5 . 0.657 -0.935
+a O1 O 0.783 0.046
+a P1 P 0.064 0.767
+a O2 O -0.702 0.117
+a O3 O^- 0.819 1.400
+a O4 O -0.530 1.610
+a P2 (P) -1.538 1.684
+b C1 C2
+b C2 C3 2
+b C2 C4
+b C4 C5
+b C5 O1
+b O1 P1
+b P1 O2 2
+b P1 O3
+b P1 O4
+b O4 P2

@@ -1,0 +1,33 @@
+nazov: deka-2,4-dienoyl-CoA
+skratka: 10:2 trans-Δ2, cis-Δ4
+sumarny: C10H15OS-CoA
+smiles: CCCCC/C=C\C=C\C(=O)S[Xe]
+zdroj: PubChem CID 5280450 (Linoleic Acid, C18H32O2) · overené 2026-11-22
+projekcia: skeletálny vzorec; medziprodukt β-oxidácie linoleátu, koenzým A skrátene ako CoA · súradnice vypočítané zo SMILES (RDKit)
+kontrola: nie
+---
+a C1 H_3C -4.195 1.047 <
+a C2 . -3.328 1.545
+a C3 . -2.463 1.043
+a C4 . -1.596 1.542
+a C5 . -0.731 1.040
+a C6 . 0.136 1.538
+a C7 . 1.001 1.037
+a C8 . 0.999 0.037
+a C9 . 1.864 -0.465
+a C10 . 1.862 -1.465
+a O1 O 0.995 -1.963
+a S1 S 2.727 -1.967
+a Xe1 CoA 2.724 -3.387
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2l
+b C7 C8
+b C8 C9 2r
+b C9 C10
+b C10 O1 2
+b C10 S1
+b S1 Xe1

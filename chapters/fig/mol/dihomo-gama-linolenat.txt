@@ -1,0 +1,50 @@
+nazov: dihomo-γ-linolenát
+skratka: 20:3 ω-6
+sumarny: C20H33O2-
+smiles: CCCCC/C=C\C/C=C\C/C=C\CCCCCCC(=O)[O-]
+zdroj: PubChem CID 5280581 (Dihomo-Gamma-Linolenic Acid, C20H34O2) · overené 2026-11-22
+projekcia: skeletálny vzorec, forma pri pH ≈ 7 · súradnice vypočítané zo SMILES (RDKit)
+---
+a C1 H_3C -2.357 -2.368 <
+a C2 . -1.490 -2.867
+a C3 . -0.625 -2.365
+a C4 . 0.242 -2.863
+a C5 . 1.107 -2.361
+a C6 . 1.974 -2.860
+a C7 . 2.839 -2.358
+a C8 . 2.837 -1.358
+a C9 . 3.702 -0.856
+a C10 . 3.700 0.144
+a C11 . 2.833 0.642
+a C12 . 2.831 1.642
+a C13 . 1.964 2.140
+a C14 . 1.099 1.639
+a C15 . 0.232 2.137
+a C16 . -0.633 1.635
+a C17 . -1.500 2.133
+a C18 . -2.365 1.632
+a C19 . -3.232 2.130
+a C20 . -4.097 1.628
+a O1 O -4.095 0.628
+a O2 ^-O -4.964 2.126 <
+b C1 C2
+b C2 C3
+b C3 C4
+b C4 C5
+b C5 C6
+b C6 C7 2r
+b C7 C8
+b C8 C9
+b C9 C10 2r
+b C10 C11
+b C11 C12
+b C12 C13 2r
+b C13 C14
+b C14 C15
+b C15 C16
+b C16 C17
+b C17 C18
+b C18 C19
+b C19 C20
+b C20 O1 2
+b C20 O2

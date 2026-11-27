@@ -1,0 +1,24 @@
+{
+  "titul": "Mapa kapitoly: tri spôsoby, ako telo prepraví lipidy a palivo z nich krvou. Črevo posiela tuk z potravy v chylomikrónoch; pečeň posiela vlastný tuk a cholesterol vo VLDL, z ktorých vznikajú IDL a LDL, a pri hladovaní vydáva ketolátky; tukové tkanivo vydáva voľné mastné kyseliny na albumíne. Tkanivá berú z chylomikrónov a VLDL mastné kyseliny lipoproteínovou lipázou, z LDL cholesterol LDL-receptorom a ketolátky spália. Nadbytočný cholesterol sa z tkanív vracia do pečene v HDL. Rámčeky s číslom sekcie sú odkazy.",
+  "sirka": 720,
+  "nadpis": "ODKIAĽ → V ČOM → KOMU",
+  "rady": [
+    [ { "id": "crevo", "nazov": "ČREVO", "text": ["tuk z potravy"] },
+      { "id": "pecen", "nazov": "PEČEŇ", "text": ["vlastný tuk a cholesterol;", "pri hladovaní acetyl-CoA navyše"], "trieda": "bx-c" },
+      { "id": "tuk", "nazov": "TUKOVÉ TKANIVO", "text": ["zásoba TAG"] } ],
+    [ { "id": "cm", "nazov": "CHYLOMIKRÓNY · 11.3", "text": ["lymfou do krvi"], "trieda": "bx-m", "odkaz": "#sec-11-3" },
+      { "id": "vldl", "nazov": "VLDL → IDL → LDL · 11.3–11.4", "text": ["jeden apoB-100 celou cestou"], "trieda": "bx-m", "odkaz": "#sec-11-4" },
+      { "id": "keto", "nazov": "KETOLÁTKY · 11.8", "text": ["rozpustné, bez nosiča"], "trieda": "bx-m", "odkaz": "#sec-11-8" },
+      { "id": "mk", "nazov": "MK NA ALBUMÍNE", "text": ["nalačno; sval, srdce, pečeň"] } ],
+    [ { "id": "lpl", "nazov": "TKANIVÁ: MK Z TAG", "text": ["lipoproteínová lipáza", "→ spáliť alebo uložiť"] },
+      { "id": "ldlr", "nazov": "TKANIVÁ: CHOLESTEROL", "text": ["LDL-receptor → lyzozóm"] },
+      { "id": "kl", "nazov": "TKANIVÁ: KETOLÝZA · 11.8.4", "text": ["sval, srdce, mozog; nie pečeň", "a erytrocyt"], "odkaz": "#sub-11-8-4" } ],
+    { "uzly": [ { "id": "hdl", "nazov": "HDL · 11.5", "text": ["nadbytočný cholesterol späť do pečene"], "trieda": "bx-c", "odkaz": "#sec-11-5" } ], "plne": false }
+  ],
+  "sipky": [
+    { "od": "crevo", "do": "cm" }, { "od": "pecen", "do": "vldl" }, { "od": "pecen", "do": "keto" }, { "od": "tuk", "do": "mk" },
+    { "od": "cm", "do": "lpl" }, { "od": "vldl", "do": "lpl" }, { "od": "vldl", "do": "ldlr" }, { "od": "keto", "do": "kl" },
+    { "od": "ldlr", "do": "hdl" }
+  ],
+  "pata": "keď to zlyhá: ateroskleróza (11.6), dyslipoproteinémie (11.7), ketoacidóza (11.9) · meranie: 11.10"
+}

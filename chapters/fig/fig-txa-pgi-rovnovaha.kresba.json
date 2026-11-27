@@ -1,0 +1,21 @@
+{
+  "titul": "Prečo nízka dávka aspirínu chráni pred trombózou. Aspirín acetyluje serín cyklooxygenázy nevratne. Doštička nemá jadro, novú COX-1 nevytvorí, a preto ostane bez tromboxánu A2 po celý svoj život, 7 až 10 dní. Endotelová bunka má jadro, enzým si do niekoľkých hodín obnoví a prostacyklín tvorí ďalej. Rovnováha sa posunie k prostacyklínu, teda proti zhlukovaniu doštičiek.",
+  "sirka": 720,
+  "nadpis": "NÍZKA DÁVKA ASPIRÍNU: JEDEN ENZÝM, DVE BUNKY",
+  "rady": [
+    { "uzly": [ { "id": "asa", "nazov": "ASPIRÍN 75–100 mg DENNE", "text": ["acetyluje serín v kanáli COX – nevratne; polčas 15–20 min"], "trieda": "bx-k" } ], "plne": false },
+    [ { "id": "dos", "nazov": "DOŠTIČKA", "text": ["bez jadra → novú COX-1 nevytvorí"], "trieda": "bx-m" },
+      { "id": "end", "nazov": "ENDOTEL", "text": ["s jadrom → enzým obnoví do hodín"], "trieda": "bx-c" } ],
+    [ { "id": "txa", "nazov": "↓ TXA₂ NA 7–10 DNÍ", "text": ["menej agregácie", "a vazokonstrikcie"], "trieda": "bx-m" },
+      { "id": "pgi", "nazov": "PGI₂ SA TVORÍ ĎALEJ", "text": ["vazodilatácia,", "brzda agregácie"], "trieda": "bx-c" } ],
+    { "uzly": [ { "id": "vysl", "nazov": "ROVNOVÁHA SA POSUNIE K PGI₂", "text": ["menej trombov · cena: krvácanie a poškodenie sliznice žalúdka"], "trieda": "bx-k" } ], "plne": false }
+  ],
+  "sipky": [
+    { "od": "asa", "do": "dos" },
+    { "od": "asa", "do": "end" },
+    { "od": "dos", "do": "txa" },
+    { "od": "end", "do": "pgi" },
+    { "od": "txa", "do": "vysl" },
+    { "od": "pgi", "do": "vysl" }
+  ]
+}

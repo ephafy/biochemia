@@ -1,0 +1,29 @@
+{
+  "titul": "Mapa kapitoly. Dvojitú väzbu po C9 si človek vyrobí sám, za C9 nie, preto musí linolovú a α-linolénovú prijať potravou. Z nich predlžovaním a desaturáciou vznikajú arachidónová kyselina, EPA a DHA. Tie majú tri osudy: stavebný materiál membrán a mozgu, palivo v β-oxidácii a východisko signálov. Z membrány sa arachidónová kyselina uvoľní fosfolipázou A2 a cyklooxygenáza z nej tvorí prostanoidy, lipoxygenáza leukotriény a lipoxíny. Na týchto krokoch pôsobia protizápalové lieky.",
+  "sirka": 720,
+  "nadpis": "OD DVOJITEJ VÄZBY K SIGNÁLU",
+  "rady": [
+    [ { "id": "vlastne", "nazov": "VIEM SÁM · 12.2", "text": ["Δ9-desaturáza: stearát → oleát", "(ω-9, ω-7 – neesenciálne)"], "odkaz": "#sec-12-2" },
+      { "id": "strava", "nazov": "MUSÍM ZJESŤ · 12.2.3", "text": ["linolová (ω-6)", "α-linolénová (ω-3)"], "trieda": "bx-m", "odkaz": "#sub-12-2-3" } ],
+    { "uzly": [ { "id": "rady", "nazov": "PREDLŽOVANIE A DESATURÁCIA · 12.3", "text": ["ω-6 → arachidónová · ω-3 → EPA, DHA"], "trieda": "bx-c", "odkaz": "#sec-12-3" } ], "plne": false },
+    [ { "id": "stavba", "nazov": "STAVBA · 12.4", "text": ["membrány, mozog, sietnica"], "odkaz": "#sec-12-4" },
+      { "id": "palivo", "nazov": "PALIVO · 12.5", "text": ["β-oxidácia + izomeráza,", "reduktáza"], "odkaz": "#sec-12-5" },
+      { "id": "signal", "nazov": "SIGNÁL · 12.6", "text": ["fosfolipáza A₂ uvoľní", "arachidonát z membrány"], "trieda": "bx-c", "odkaz": "#sec-12-6" } ],
+    [ { "id": "cox", "nazov": "COX · 12.7", "text": ["prostaglandíny, prostacyklín,", "tromboxán"], "trieda": "bx-c", "odkaz": "#sec-12-7" },
+      { "id": "lox", "nazov": "LOX · 12.8", "text": ["leukotriény"], "trieda": "bx-m", "odkaz": "#sec-12-8" },
+      { "id": "koniec", "nazov": "KONIEC ZÁPALU · 12.9", "text": ["lipoxíny, rezolvíny;", "P450, izoprostány"], "odkaz": "#sec-12-9" } ],
+    { "uzly": [ { "id": "lieky", "nazov": "KDE ZASAHUJÚ LIEKY A CHOROBY · 12.10, 12.11", "text": ["glukokortikoidy, NSAID, aspirín, antileukotriény"], "trieda": "bx-k", "odkaz": "#sec-12-10" } ], "plne": false }
+  ],
+  "sipky": [
+    { "od": "vlastne", "do": "rady" },
+    { "od": "strava", "do": "rady" },
+    { "od": "rady", "do": "stavba" },
+    { "od": "rady", "do": "palivo" },
+    { "od": "rady", "do": "signal" },
+    { "od": "signal", "do": "koniec" },
+    { "od": "signal", "do": "lox" },
+    { "od": "signal", "do": "cox" },
+    { "od": "cox", "do": "lieky" },
+    { "od": "lox", "do": "lieky" }
+  ]
+}
